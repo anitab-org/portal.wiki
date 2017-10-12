@@ -1,0 +1,4 @@
+Welcome to the portal wiki!
+===========================
+
+To Setup the environment of the project in MacOS follow `this<https://github.com/systers/portal/wiki/Installation-Instructions-for-MacOS>`_.
