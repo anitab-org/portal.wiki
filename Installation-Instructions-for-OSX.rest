@@ -1,4 +1,4 @@
-Setup for Developers (working on MacOS)
+Setup for Developers (working on OSX)
 =======================================
 
 * **Requirements:**
