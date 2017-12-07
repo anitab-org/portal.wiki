@@ -13,4 +13,4 @@ See the full [Code of Conduct](https://github.com/systers/portal/blob/master/cod
 ## portal
 The Systers Portal is for our communities to post and share information within and with other communities
 
-To Setup the environment of the project in OSX follow `this <https://github.com/systers/portal/wiki/Installation-Instructions-for-MacOS>`_.
+To Setup the environment of the project in OSX follow [this] (https://github.com/systers/portal/wiki/Installation-Instructions-for-MacOS).
