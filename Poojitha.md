@@ -4,13 +4,13 @@
 
 Days | Work Hours(December) | Meeting
 -- | -- | --
-Monday | 10:00 AM- 01:00 AM |  
-Tuesday | 6:00 PM- 08:00 PM |  
-Wednesday | 10:00 AM- 01:00 AM | 1:1 With May, 11 PM
-Thursday | 6:00 PM- 08:00 PM |  
-Friday | 10:00 AM- 01:00 AM |  
-Saturday | 10:00 AM- 01:00 AM |  
-Sunday | 04:00 PM- 06:00 PM |  
+Monday | 4:00 PM- 12:00 AM |  
+Tuesday | 4:00 PM- 12:00 AM |  
+Wednesday | 4:00 PM- 12:00 AM | 1:1 With May, 11 PM
+Thursday | 4:00 PM- 12:00 AM |  
+Friday | 4:00 PM- 12:00 AM |  
+Saturday | 4:00 PM- 12:00 AM |  
+Sunday | 4:00 PM- 12:00 AM  
 
 ### Weekly Status Report for Week 1 (Dec 5 - Dec 12)
 
