@@ -15,4 +15,5 @@ Sunday | 4:00 PM- 12:00 AM
 ### Weekly Status Report for Week 1 (Dec 5 - Dec 12)
 
 
+### Weekly Status Report for Week 2 (Dec 12 - Dec 19)
 
