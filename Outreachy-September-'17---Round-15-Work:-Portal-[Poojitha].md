@@ -1,8 +1,8 @@
 Wiki Page for description of Outreachy work for Systers Portal.
 ***
 
-As part of Outreachy'17, the following features will be dealt
-- New communities will be requested, admin will be able to add a new community
+As part of Outreachy'17, the following features will be dealt.
+- New communities will be requested, admin will be able to add a new community.
 - Requesting a meetup location, meetup.
 - Migration of Portal.
 - [Issues that are tagged Outreachy](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Program%3A+Outreachy%22)
