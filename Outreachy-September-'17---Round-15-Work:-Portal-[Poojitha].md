@@ -19,7 +19,7 @@ Saturday | 4:00 PM- 12:00 AM |
 Sunday | 4:00 PM- 12:00 AM  
 
 ## Links 
-
+- List of [Todos](https://github.com/systers/portal/issues/287)
 - Blog [link](https://poojithansl7.wordpress.com/)
 - Proposal [link](https://docs.google.com/document/d/1-ZtTcL2JWfV3JTJ5YS7tzy2NPgTTEd39jvS1haFqjuk/edit?usp=sharing)
 - Work timeline [link1](https://docs.google.com/spreadsheets/d/1KwXOnYKKZRmXYRATU4a1uEQSNAuf13vaG5MBr46YJy0/edit#gid=0)
