@@ -8,7 +8,7 @@ As part of Outreachy'17, the following features will be dealt
 - [Issues that are tagged Outreachy](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Program%3A+Outreachy%22)
 ## Work Hours
 
-Days | Work Hours(December) | Meeting
+Days | Work Hours(January) | Meeting
 -- | -- | --
 Monday | 4:00 PM- 12:00 AM |  
 Tuesday | 4:00 PM- 12:00 AM |  
