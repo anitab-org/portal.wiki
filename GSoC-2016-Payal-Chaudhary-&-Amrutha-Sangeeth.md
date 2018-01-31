@@ -1,3 +1,6 @@
+[Payal Chaudhary](#payal-chaudhary)  
+[Amrutha Sangeeth](#amrutha-sangeeth)  
+
 # Payal Chaudhary
 I am a second year undergraduate, coder, foodie, music lover, sports enthusiast and an avid traveller.
 
@@ -279,3 +282,239 @@ I will be adding and completing the meetup features in the systers portal.
 * N/A
 #### How does your progress compare to your project schedule?
 * On Track
+
+# Amrutha Sangeeth
+## Short Bio
+I am a final year Computer Science Engineering undergraduate student at Amrita Vishwa Vidyapeetham, Kollam. I am an active member of Free and Open Source club in my college, which explains my interest in Open Source contributions
+
+I have contributed to open source organizations like Mediawiki, Linux Kernel etc. I have also worked on Django projects which was developed on class-based views.
+
+## Profiles
+[Github](https://github.com/amruthasangeeth/)  
+[Linkedin](https://www.linkedin.com/in/amrutha-s-49699988?trk=hp-identity-name)  
+[Facebook](https://www.facebook.com/profile.php?id=100004403283445&fref=ts)  
+[Email](amruthasangeeth@gmail.com)  
+
+## Migrating Volunteer Management System to Class based views
+Systers’ Volunteer Management System currently uses function based views. It repeats certain patterns again and again, and is mostly redundant. Function based views are deprecated after Python version 1.3. Class Based generic views helps to streamline common use cases, saving development time and effort. Considering various advantages of shifting to CBV, I propose this migration for all the apps in VMS.
+
+The project also aims at implementing a django-haystack powered Search functionality to VMS to search volunteers by region/city, job/task etc. Haystack helps to write search code once and choose the search engine we want it to run on, and is particularly modular.
+
+## Project details and Timeline
+[Proposal](https://drive.google.com/file/d/0B6pCu-IAXPnLR1JFcmpsUDVrUU0/view?usp=drive_web)
+
+## [vms] - Weekly Status Report for Week 1
+#### What have you accomplished this week (list specific items accomplished)?
+* Migrated home application from function based views to class based views
+* Started working on authentication application
+#### What issues or roadblocks have you encountered this week?
+* N/A
+#### Have they been resolved, and if so, how?
+* N/A
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* N/A
+#### Is further assistance necessary to resolve existing issues?
+* N/A
+#### What do you plan to accomplish next week?
+* To complete authentication application
+#### How does your progress compare to your project schedule?
+* On track
+
+## [vms] - Weekly Status Report for Week 2
+#### What have you accomplished this week (list specific items accomplished)?
+* Had a meeting with the mentors and discussed the doubts in project
+* Timeline has been updated and few more tasks are added to it
+* Migrated authentication application from function based views to class based views
+* Started working on administrator application
+#### What issues or roadblocks have you encountered this week?
+* Had confusion with the `AUTH_USER_MODEL` to be given in `settings.py`
+#### Have they been resolved, and if so, how?
+* Yes, It is open for discussion.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, report generation in administrator view is not yet done. Discussion on this is going on.
+#### Is further assistance necessary to resolve existing issues?
+* Currently my mentors are helping me in this
+#### What do you plan to accomplish next week?
+* To complete administrator application
+* To start with the task, 'Not allowing a shift cancellation once the shift is started'
+#### How does your progress compare to your project schedule?
+* On track
+
+## [vms] - Weekly Status Report for Week 3
+#### What have you accomplished this week (list specific items accomplished)?
+* Migrated registration application from function based views to class based views
+* Started working on administrator application
+#### What issues or roadblocks have you encountered this week?
+* Trying to implement two views inside one view for report generation in administrator
+* I had to divert from timeline
+#### Have they been resolved, and if so, how?
+* No, not yet
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, the same problem is not yet fixed
+#### Is further assistance necessary to resolve existing issues?
+* Yes, need a discussion with mentors
+#### What do you plan to accomplish next week?
+* Final year project review in college is planned for this week
+* Need some changes in the timeline
+#### How does your progress compare to your project schedule?
+* Slight changes in the timeline
+
+## [vms] - Weekly Status Report for Week 4
+#### What have you accomplished this week (list specific items accomplished)?
+* Migrated administrator application from function based views to class based views
+#### What issues or roadblocks have you encountered this week?
+* Implementing two views inside one view for report generation in administrator app was little hard
+#### Have they been resolved, and if so, how?
+* Yes
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes, test cases are failing
+#### Is further assistance necessary to resolve existing issues?
+* Yes, we are having discussions in slack channel
+#### What do you plan to accomplish next week?
+* It is mid term evaluation
+* Plan to start implement email confirmation and password reset for users
+#### How does your progress compare to your project schedule?
+* Slight changes in the timeline
+
+## [vms] - Weekly Status Report for Week 6
+#### What have you accomplished this week (list specific items accomplished)?
+* I could not work last week since I moved to Chennai and was busy with joining at my company. I was not able to complete the task as per the timeline. Email confirmation and password reset is pending. I started with migration of Event app.
+#### What issues or roadblocks have you encountered this week?
+* I couldn't follow the timeline due to the unexpected receive of date of joining and shifting to Chennai.
+#### Have they been resolved, and if so, how?
+The following tasks are pending
+* Fixing test case failures for
+* Migrating authentication app to CBV
+* Migrating administration app to CBV
+* Not allowing a shift cancellation once the shift is started
+* Implement forgot password functionality
+* Email confirmation for account functionality
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Completion of migration of Event and Job app
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 7
+#### What have you accomplished this week (list specific items accomplished)?
+* Corrected the failing test cases of authentication and administrator app
+* Started with the Event app
+#### What issues or roadblocks have you encountered this week?
+* To make up with the schedule.
+#### Have they been resolved, and if so, how?
+* I am working on that to catch up with the timeline.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Completion of migration of Event and Job app
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 8
+#### What have you accomplished this week (list specific items accomplished)?
+* Finished migrating Event app
+* Continuing with Job and Organization app
+#### What issues or roadblocks have you encountered this week?
+* To make up with the schedule.
+#### Have they been resolved, and if so, how?
+* I am working on that to catch up with the timeline.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Completion of migration of Job and Organization app
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 9
+#### What have you accomplished this week (list specific items accomplished)?
+* Finished Job event
+* Continuing with Organization and Shift app
+#### What issues or roadblocks have you encountered this week?
+* To make up with the schedule.
+#### Have they been resolved, and if so, how?
+* I am working on that to catch up with the timeline.
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Completion of migration of Organization and Event app
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 10
+#### What have you accomplished this week (list specific items accomplished)?
+* Created PRs for the migration of Event, Job and Organization apps
+#### What issues or roadblocks have you encountered this week?
+* To correct the errors that causes failures in test cases
+#### Have they been resolved, and if so, how?
+* No, they are not resolved yet
+* Test cases are failing
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Completion of migration of Shift and Volunteer
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 11
+#### What have you accomplished this week (list specific items accomplished)?
+* Migrated Volunteer app and Event app. But test cases are failing
+#### What issues or roadblocks have you encountered this week?
+* To correct the errors that causes failures in test cases
+#### Have they been resolved, and if so, how?
+* No, they are not resolved yet
+* Test cases are failing
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* Yes
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Correcting failures in test cases
+* To post the pending blog posts
+#### How does your progress compare to your project schedule?
+* Behind the schedule.
+
+## [vms] - Weekly Status Report for Week 12
+#### What have you accomplished this week (list specific items accomplished)?
+* Completed migration of Shift and Volunteer app
+* Fixed the failures in test cases
+#### What issues or roadblocks have you encountered this week?
+* Test cases failure
+#### Have they been resolved, and if so, how?
+* Yes
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Work on suggestions from mentors
+* Work on bugs if any
+* Prepare documentation
+#### How does your progress compare to your project schedule?
+* On track
+
+## [vms] - Weekly Status Report for Week 13
+#### What have you accomplished this week (list specific items accomplished)?
+* Fixed the issues of test case faliure
+#### What issues or roadblocks have you encountered this week?
+* NA
+#### Have they been resolved, and if so, how?
+* NA
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+* No
+#### Is further assistance necessary to resolve existing issues?
+* No
+#### What do you plan to accomplish next week?
+* Work on suggestions from mentors
+#### How does your progress compare to your project schedule?
+* On track
