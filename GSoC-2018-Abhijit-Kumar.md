@@ -12,7 +12,7 @@ I am a Civil Engineering Student at Bits Pilani,Pilani Campus,India.I have been 
 ### Weekly Status Report for Week 1
 #### What have you accomplished this week (list specific items accomplished)?
 
-I am trying to complete the blog to be shared with the community.I have updated my slack account and completed other formalities like setting up the wiki page.
+I am trying to complete the blog to be shared with the community.I have updated my slack account and completed other formalities like setting up the wiki page.I have reviewed several PRs approving some and suggesting changes for the rest.
 
 #### What issues or roadblocks have you encountered this week?
 
