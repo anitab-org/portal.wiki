@@ -7,7 +7,37 @@
 I am a Civil Engineering Student at Bits Pilani,Pilani Campus,India.I have been coding for over three years in languages like java,C,C++ and Python.I love to play the guitar,sketch,compose poetry and hit the gym.
 
 ## Profile Links
-[Gmail.com](f2016826@pilani.bits-pilani.ac.in) | My Blog | [Github](https://github.com/abhi20161997)| GSoC 2018 Proposal Link
+[Gmail.com](f2016826@pilani.bits-pilani.ac.in) | My Blog | [Github](https://github.com/abhi20161997)| [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1l_Fr01JeFHiw1YQEkL_ZiCdih8GNNHGmVWbzMp2gTkU/edit#heading=h.3p15pulrd9rw)
+
+## Weekly Status Report for Week 1
+### What have you accomplished this week (list specific items accomplished)?
+
+I am trying to complete the blog to be shared with the community.I have updated my slack account and completed other formalities like setting up the wiki page.
+
+### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+### Have they been resolved, and if so, how?
+
+-N.A-
+
+### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+### Is further assistance necessary to resolve existing issues?
+
+No
+
+### What do you plan to accomplish next week?
+
+Next week I plan to attend project meets and team building sessions( if any) and get my previous approved PR's merged.
+
+### How does your progress compare to your project schedule?
+
+TBD
+
 
 
 
