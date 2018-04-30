@@ -1,7 +1,15 @@
 # Abhijit Kumar
 
 ## Work Hours
-### TBD
+| Days      | Hours (IST) | Meeting | Tool  |
+| --------- | ----------- | ------- | ----- |
+| Monday    | TBD         |         | Slack, TBD |
+| Tuesday   | TBD         |         | Slack, TBD |
+| Wednesday | TBD         |         | Slack, TBD |
+| Thursday  | TBD         | Team Meeting | Zoom, Slack |
+| Friday    | TBD         |         | Slack, TBD |
+| Saturday  | TBD         |         | Slack, TBD |
+| Sunday    | TBD         |         | Slack, TBD |
 
 ## Short Bio
 I am a Civil Engineering Student at Bits Pilani,Pilani Campus,India.I have been coding for over three years in languages like java,C,C++ and Python.I love to play the guitar,sketch,compose poetry and hit the gym.
