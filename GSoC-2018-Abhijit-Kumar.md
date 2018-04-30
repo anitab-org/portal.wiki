@@ -7,12 +7,17 @@
 I am a Civil Engineering Student at Bits Pilani,Pilani Campus,India.I have been coding for over three years in languages like java,C,C++ and Python.I love to play the guitar,sketch,compose poetry and hit the gym.
 
 ## Profile Links
-[Gmail.com](f2016826@pilani.bits-pilani.ac.in) | My Blog | [Github](https://github.com/abhi20161997)| [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1l_Fr01JeFHiw1YQEkL_ZiCdih8GNNHGmVWbzMp2gTkU/edit#heading=h.3p15pulrd9rw)
+[Gmail.com](f2016826@pilani.bits-pilani.ac.in) | [My Blog](https://f2016826.wixsite.com/mysite ) | [Github](https://github.com/abhi20161997)| [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1l_Fr01JeFHiw1YQEkL_ZiCdih8GNNHGmVWbzMp2gTkU/edit#heading=h.3p15pulrd9rw)
 
 ### Weekly Status Report for Week 1
 #### What have you accomplished this week (list specific items accomplished)?
 
-I am trying to complete the blog to be shared with the community.I have updated my slack account and completed other formalities like setting up the wiki page.I have reviewed several PRs approving some and suggesting changes for the rest. I discussed about the feasibility of my timeline with the mentors.
+>I completed the blog to be shared with the community.
+>I have updated my slack account and completed other formalities like setting up the wiki page.
+>I have reviewed several PRs approving some and suggesting changes for the rest.
+>I discussed about the feasibility of my timeline with the mentors.
+>I attended the kickoff project meet.
+>I attended a 1:1 with a mentor.
 
 #### What issues or roadblocks have you encountered this week?
 
