@@ -3,10 +3,10 @@
 ## Work Hours
 | Days      | Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    | TBD         |         | Slack, TBD |
+| Monday    | TBD         | Team Meeting| Slack, Hangouts |
 | Tuesday   | TBD         |         | Slack, TBD |
 | Wednesday | TBD         |         | Slack, TBD |
-| Thursday  | TBD         | Team Meeting | Zoom, Slack |
+| Thursday  | TBD         |         | Slack, TBD |
 | Friday    | TBD         |         | Slack, TBD |
 | Saturday  | TBD         |         | Slack, TBD |
 | Sunday    | TBD         |         | Slack, TBD |
