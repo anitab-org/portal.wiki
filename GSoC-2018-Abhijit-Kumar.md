@@ -3,13 +3,18 @@
 ## Work Hours
 | Days      | Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    | TBD         | Team Meeting| Slack, Hangouts |
-| Tuesday   | TBD         |         | Slack, TBD |
-| Wednesday | TBD         |         | Slack, TBD |
-| Thursday  | TBD         |         | Slack, TBD |
-| Friday    | TBD         |         | Slack, TBD |
-| Saturday  | TBD         |         | Slack, TBD |
-| Sunday    | TBD         |         | Slack, TBD |
+| Monday    | 9:30PM-10:30PM         | Team Meeting| Slack, Hangouts |
+| Monday    | 10:30PM-11:00PM         | 1:1 with Yatna| Slack, Hangouts |
+| Monday    | 8:00AM-9:00AM, 10:00PM-2:00AM         | | Slack, TBD |
+| Tuesday   | 10:10:30PM         | 1:1 with Nida| Slack, TBD |
+| Tuesday   | 8:00AM-10:00AM,10:00PM-2:00AM        | | Slack, TBD |
+| Wednesday   | 10:10:30PM         | 1:1 with Poojitha| Slack, Hangouts |
+| Wednesday   | 8:00AM-10:00AM,10:00PM-2:00AM        | | Slack, TBD |
+| Thursday   | 8:00AM-10:00AM,10:00PM-2:00AM        | | Slack, TBD |
+| Friday   | 9:30PM-10:30PM        |GSoC Happy Hour | Slack, Zoom |
+| Friday   | 8:00AM-10:00AM,10:30PM-2:00AM        | | Slack, TBD |
+| Saturday  | 10:00PM-2:00AM       |         | Slack, TBD |
+| Sunday    | 10:00PM-2:00AM         |         | Slack, TBD |
 
 ## Short Bio
 I am a Civil Engineering Student at Bits Pilani,Pilani Campus,India.I have been coding for over three years in languages like java,C,C++ and Python.I love to play the guitar,sketch,compose poetry and hit the gym.
@@ -55,7 +60,8 @@ TBD
 #### What have you accomplished this week (list specific items accomplished)?
 
 - discussed about the feasibility of my timeline with the mentors.
-- attended a 1:1 with a mentor.
+- attended a 1:1 with a Nida.
+- attended a 1:1 with Poojitha
 
 #### What issues or roadblocks have you encountered this week?
 
