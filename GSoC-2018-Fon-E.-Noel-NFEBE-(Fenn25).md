@@ -63,7 +63,7 @@ N/A this week
 In Time
 
 ***
-### Weekly Status Report for Week 2
+### Weekly Status Report for Week 2 (Community Bonding)
 
 1. Attended Infrastructure Web Kick off meeting on April 30th From 9:30 PM to 10:20 PM (IST)
 1. Created Student Wiki for project (this page 1st May 2018)
