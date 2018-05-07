@@ -62,6 +62,8 @@ TBD
 - discussed about the feasibility of my timeline with the mentors.
 - attended a 1:1 with a Nida.
 - attended a 1:1 with Poojitha
+- attended a 1:1 with Yatna.
+- attended a team meeting.
 
 #### What issues or roadblocks have you encountered this week?
 
