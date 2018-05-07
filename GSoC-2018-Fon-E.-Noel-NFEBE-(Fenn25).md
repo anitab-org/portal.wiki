@@ -2,15 +2,15 @@
 
 ## Work Hours
 
-| Days  | Hours (IST) | Meeting | Tool |
+| Days  | Hours (CAT) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 11:30PM - 6:30AM  | Scrum (16:00GMT), Weekly Meeting (17:00GMT) | Zoom, Google Hangouts, Slack |
-| Tuesday  | 11:30PM - 6:30AM  | N/A | Slack |
-| Wednesday  | 11:30PM - 6:30AM  |Scrum (16:00GMT)  | Slack |
-| Thursday  | 11:30PM - 6:30AM  | Team Meeting | Zoom, Slack |
-| Friday  | 11:30PM - 6:30AM  | Scrum (16:00GMT) | Google Hangouts, Slack |
-| Saturday  | 3:30PM - 5:00AM | ALL Teams Meeting | Zoom, Slack |
-| Sunday  | 5:30PM - 5:00AM | N/A | Slack |
+| Monday  | 8:00PM - 1:00AM  | Scrum (16:00GMT), Weekly Meeting (17:00GMT) | Zoom, Google Hangouts, Slack |
+| Tuesday  | 8:00PM - 1:00AM  | N/A | Slack |
+| Wednesday  | 8:00PM - 1:00AM  |Scrum (16:00GMT)  | Slack |
+| Thursday  | 8:00PM - 1:00AM  | Team Meeting | Zoom, Slack |
+| Friday  | 8:00PM - 1:00AM  | Scrum (16:00GMT) | Google Hangouts, Slack |
+| Saturday  | 12:00PM - 10:00PM | ALL Teams Meeting | Zoom, Slack |
+| Sunday  | 12:00PM - 8:00PM | N/A | Slack |
 
 ## Short Bio
 
@@ -67,29 +67,39 @@ In Time
 
 1. Attended Infrastructure Web Kick off meeting on April 30th From 9:30 PM to 10:20 PM (IST)
 1. Created Student Wiki for project (this page 1st May 2018)
+1. Scheduled 2nd 1:1 with Mona (2nd May 2018)
+1. Attended GSoC happy hours (4th May 2018)
+1. Sent Meha updates on work done, progress and what’s next(4th May 2018)
+1. Attended meeting with Monal (5th  MAY 2018)
+1. Completed issue [#371](https://github.com/systers/portal/issues/371) created by Mona about Todos. (5th May 2018)
+1. Completed issue [#372](https://github.com/systers/portal/issues/372) created by Mona to make Portal responsive on large screens (5th May 2018)
+1. Wrote second blog post [GSoC at Systers (Part 2 of 3)](https://www.probewrite.com/articles/69/gsoc-at-systers-part-2-of-3)
+
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+No major issue, _scheduling meetings with participants across multiple timezones challenging, missed two meetings :)_
 
 **Have they been resolved, and if so, how?**
 
-TBD
+_Partially_
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+N/A
 
 **What do you plan to accomplish next week?**
-
-TBD
+1. Continue community bonding (interacting, helping, attend all meetings, enjoy Happy Hour meetings)
+1. Have catchup meeting with Mona
+2. Schedule timeline discussion meeting with Meha
+3. Finalize work plan 
+4. Complete issue #373
+5. Issue [#307](https://github.com/systers/portal/issues/307) has been reopened, continue to debug
 
 **How does your progress compare to your project schedule?**
 
-TBD
-
-***
+In Time
