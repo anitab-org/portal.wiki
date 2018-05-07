@@ -4,11 +4,11 @@
 
 | Days  | Hours (CAT) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 8:00PM - 1:00AM  | Scrum (16:00GMT), Weekly Meeting (17:00GMT) | Zoom, Google Hangouts, Slack |
+| Monday  | 8:00PM - 1:00AM  | Scrum (5:00PM), Weekly Meeting (17:00GMT) | Zoom, Google Hangouts, Slack |
 | Tuesday  | 8:00PM - 1:00AM  | N/A | Slack |
-| Wednesday  | 8:00PM - 1:00AM  |Scrum (16:00GMT)  | Slack |
+| Wednesday  | 8:00PM - 1:00AM  |Scrum (5:00PM)  | Slack |
 | Thursday  | 8:00PM - 1:00AM  | Team Meeting | Zoom, Slack |
-| Friday  | 8:00PM - 1:00AM  | Scrum (16:00GMT) | Google Hangouts, Slack |
+| Friday  | 8:00PM - 1:00AM  | Scrum (5:00PM) | Google Hangouts, Slack |
 | Saturday  | 12:00PM - 10:00PM | ALL Teams Meeting | Zoom, Slack |
 | Sunday  | 12:00PM - 8:00PM | N/A | Slack |
 
