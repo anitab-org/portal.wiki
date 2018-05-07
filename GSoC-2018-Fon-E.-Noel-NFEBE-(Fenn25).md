@@ -2,7 +2,7 @@
 
 ## Work Hours
 
-| Days  | Hours (CAT) | Meeting | Tool |
+| Days  | Hours (WAT = GMT/UTC +1) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
 | Monday  | 8:00PM - 1:00AM  | Scrum (5:00PM), Weekly Meeting (17:00GMT) | Zoom, Google Hangouts, Slack |
 | Tuesday  | 8:00PM - 1:00AM  | N/A | Slack |
