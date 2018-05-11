@@ -63,11 +63,12 @@ TBD
 - attended a 1:1 with a Nida.
 - attended a 1:1 with Poojitha
 - attended a 1:1 with Yatna.
+- attended a 1:1 with Prachi.
 - attended a team meeting.
 
 #### What issues or roadblocks have you encountered this week?
 
-No roadblocks for this week.
+College exams.
 
 #### Have they been resolved, and if so, how?
 
