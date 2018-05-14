@@ -88,7 +88,45 @@ Next week I plan to attend project meets and team building sessions( if any) and
 
 #### How does your progress compare to your project schedule?
 
-TBD
+no lagging as of now.
+
+### Weekly Status Report for Week 3
+#### What have you accomplished this week (list specific items accomplished)?
+
+- discussed about the feasibility of my timeline with the mentors.
+- created an issue for my first PR.
+- created a [blog ](https://gsoc12479436.wordpress.com/2018/05/13/the-journey-begins/)upon my journey and community bonding.
+- attended a 1:1 with Yatna.
+- attended a team meeting.
+- divided my deliverables into subparts.
+
+#### What issues or roadblocks have you encountered this week?
+
+College exams and flight delays.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+Next week I plan to attend project meets,team building sessions and sent PRs for my planned issues.
+
+#### How does your progress compare to your project schedule?
+
+no lagging as of now.
+
+
+
+
 
 
 
