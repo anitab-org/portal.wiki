@@ -103,3 +103,49 @@ N/A
 **How does your progress compare to your project schedule?**
 
 In Time
+### Weekly Status Report for Week 3 (Community Bonding - Last Week)
+
+1. Scheduled recurring 1:1 with Mona (8th May 2018)
+1. Configured local environment for CI/CD in staging repo, install jenkins, jre, pytest, pytest-django, pylint.. (10th May 2018)
+1. Wrote test bash scripts in django-ci (staging repo) for jenkins (10th May 2018)
+1. Completed piled github checks (created [#380](https://github.com/systers/portal/issues/380) [#381](https://github.com/systers/portal/issues/381), added responses where needed checked  watch updates from vms)  (8am - 10am 11th May 2018)
+1. Created jobs in jenkins using new environment configured, explored options (1th May 2018)
+1. Added missing meetings to shared calendar (11th May 2018)
+1. Advanced automatic building/testing with html reports and coverage graphs on staging test repo [(django-ci)](http://django-testing/) using bash scripts (11th May 2018)
+1. Attended GSoC happy hours [played skribble with team! Was much fun :)] (11th May 2018)
+1. Hosted/attended 1:1 with Mona from 11:00 PM to 11:40 PM (11th May 2018)
+1. Studied extensively on writing bash scripts [to be employed in writing better automation scripts] (13th May 2018)
+1. Attended infrastructure-web team building session from 2:20 PM to 3PM (13th May 2018)
+1. Added issues/task to timeline for first coding week (13th May 2018)
+
+
+**What issues or roadblocks have you encountered this week?**
+
+No major issue, _Had a two day power outage though :), Meha is busy and not easily reachable, Mona needs more resources to understand CI/CD_
+
+**Have they been resolved, and if so, how?**
+
+Not yet.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+1. Complete gsoc issues/tasks added to timeline for week 4  (13th May 2018)
+1. Publish last blog post (Part 3) for community bonding period
+1. Attending team building meeting
+1. Attend all 1:1s 
+1. Attend GSoC Happy Hours
+1. Break down week 5 deliverables
+1. Update timeline with new task for week 5
+1. Publish first blog (Change Logs Part 1) for coding period.
+1. Update Reports 
+
+**How does your progress compare to your project schedule?**
+
+In Time
