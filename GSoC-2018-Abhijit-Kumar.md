@@ -54,7 +54,7 @@ Next week I plan to attend project meets and team building sessions( if any) and
 
 #### How does your progress compare to your project schedule?
 
-TBD
+no lagging as of now.
 
 ### Weekly Status Report for Week 2
 #### What have you accomplished this week (list specific items accomplished)?
