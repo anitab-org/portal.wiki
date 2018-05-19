@@ -129,9 +129,13 @@ no lagging as of now.
 
 - attended the VMS weekly meet.
 - discussed about the API creation to communicate with VMS.
-- sent a PR for my first issue
-- created my next issue
-- attended the GSoC happy hour
+- sent a PR for my first issue.
+- created my next issue.
+- attended the GSoC happy hour.
+- had a 1:1 with Monal.
+- attended a team building session with Infrastructure(Web).
+- updated my issues and PRs as per Monal's advice.
+- sent a PR to my second issue.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
