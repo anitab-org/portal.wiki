@@ -131,6 +131,7 @@ no lagging as of now.
 - discussed about the API creation to communicate with VMS.
 - sent a PR for my first issue
 - created my next issue
+- attended the GSoC happy hour
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
