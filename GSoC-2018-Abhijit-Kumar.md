@@ -130,6 +130,7 @@ no lagging as of now.
 - attended the VMS weekly meet.
 - discussed about the API creation to communicate with VMS.
 - sent a PR for my first issue.
+- wrote a blog on the first coding week.
 - created my next issue.
 - attended the GSoC happy hour.
 - had a 1:1 with Mona.
