@@ -149,3 +149,51 @@ N/A
 **How does your progress compare to your project schedule?**
 
 In Time
+
+
+### Weekly Status Report for Week 4 (Coding - First Week)
+
+1. Updated GSoC progressive report document as specified by Mona, some updates still pending (14th May 2018)
+1. Updated wiki report for all community bonding period, week 1 to 3 (14th May 2018)
+1. Created all issues in timeline for first coding week (Week 4) (14th May 2018)
+1. Observed google/yapf python code formatter tool, added for consideration to fix lint warnings (14th May 2018) 
+1. Github clean up, deleted fix-branches for all merged issues ([#375](https://github.com/systers/portal/pull/375), [#367](https://github.com/systers/portal/pull/367) and [#364](https://github.com/systers/portal/pull/364)), added responses where require
+1. Attended 1:1 with Meha (May 17th 2018)
+1. Attended community open session (May 17th 2018)
+1. Created new issues ([#395](https://github.com/systers/portal/pull/395) [#394](https://github.com/systers/portal/pull/395)) on github in addition to earlier ones (May 17, 18 2018)
+1. Submitted PR for week one milestone 
+1. Infrastructure/Portal weekly meeting (May 19th 2018)
+1. Attending Team Building session(May 19th 2018)
+1. Completed issue  configured travis staging environment to run selenium tests attached in week one PR
+1. Submitted PR for codacy issue, review PR (script) for environment setup automation
+1. Completed week one task/issue [#383](https://github.com/systers/portal/pull/383)  (20th May 2018) 
+1. Created dependent issue [#400](https://github.com/systers/portal/pull/400) that prevented proper completion of #383 (21st May 2018)
+1. Updated timeline deliverables document with coding week one  issue numbers(21st May 2018)
+1. Created task for week in timeline deliverables (21st Many 2018)
+1. Updated this document with week 4 report.
+
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Mentor swap at eve of coding phase, delayed week one task descision single handedly decided and created task in absolute accordance with timeline.
+1. Codacy is flagging legitimate python code due to some configurations being left as default on the org's codacy account. This wasted a lot of my time.
+
+**Have they been resolved, and if so, how?**
+
+Not completely. An issue has been an is being followed up for codacy.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+TBA
+
+**How does your progress compare to your project schedule?**
+
+In Time
