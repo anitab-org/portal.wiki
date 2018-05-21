@@ -132,9 +132,9 @@ no lagging as of now.
 - sent a PR for my first issue.
 - created my next issue.
 - attended the GSoC happy hour.
-- had a 1:1 with Monal.
+- had a 1:1 with Mona.
 - attended a team building session with Infrastructure(Web).
-- updated my issues and PRs as per Monal's advice.
+- updated my issues and PRs as per Mona's advice.
 - sent a PR to my second issue.
 
 #### What issues or roadblocks have you encountered this week?
