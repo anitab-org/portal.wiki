@@ -168,10 +168,14 @@ no lagging as of now.
 
 - attended the Portal weekly meet.
 - created my next issue.
-- had a 1:1 with Yatna.
+- had 2 1:1s with Yatna.
 - had a 1:1 with Prachi.
 - had a team meeting with May, Prachi and Anjali regarding VMS API.
 - updated my issues and PRs as per mentors advice.
+- attended a 1:1 with Poojitha
+- submitted the API documentation.
+- worked on PR amendments by mentors.
+- attended the Portal weekly meeting.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
