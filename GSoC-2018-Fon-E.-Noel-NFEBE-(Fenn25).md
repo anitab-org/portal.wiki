@@ -192,7 +192,65 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-TBA
+1. Attending team building meeting
+1. Attend all 1:1s 
+1. Attend GSoC Happy Hours
+1. Break coding week 1 deliverables
+1. Update timeline with new task for week 5
+1. Publish blog change log for week 5
+1. Update Reports 
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+
+### Weekly Status Report for Week 5 (Coding - First Week)
+
+1. Created task for week in timeline deliverables (21st May 2018)
+1. Created live demo video for week one report (21st May 2018)
+1. Published week 1 report blog (21st May 2018)
+1. Attended 1:1 with Prachi (22nd May 2018)
+1. Created issue for task on timeline deliverables for week 2 coding (22nd May 2018)
+1. Reviewed and tested PR [#393](https://github.com/systers/portal/pull/393) locally (22nd May 2018) [checkin-flag]
+1. Added all requested changes and squashed commits for week 1 milestone (22nd May 2018)
+1. Scheduled first team meeting including all two mentors (with new mentor Nida reassigned) and me.
+1. Created week two PR [#407](https://github.com/systers/portal/pull/407) with can-goto tests for base pages (May 24th 2018)
+1. Attended GSoC Happy Hours (May 25th 2018)
+1. Adjusted week two PR to accommodate reviews (May 25th 2018)
+1. Completed week  two task [PR]() (May 26th 2018) 
+1. Attended First 1:1 with Nida (May 28th 2018)
+1. Made what has changed [video](https://youtu.be/yPPU_lpKwNc) for week two blog report (May 28th 2018)
+1. Published week two blog report (May 28th 2018)
+1. Attended 1:1 with Prachi (May 29th 2018)
+1. Created coding week 3 tasks / Updated timeline document (May 30th 2018)
+1. Cleaned github (deleted week 3 branch, responded to all issues requiring my attention) (May 30th 2018)
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Attended catch up meetings for two meetings missed
+1. Attending team building meeting
+1. Attend all 1:1s 
+1. Attend GSoC Happy Hours
+1. Publish coding week 3 (week 6) change log
+1. Update Reports 
 
 **How does your progress compare to your project schedule?**
 
