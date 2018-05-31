@@ -206,6 +206,10 @@ no lagging as of now.
 #### What have you accomplished this week (list specific items accomplished)?
 
 - published a blog on the Second Coding week.
+- created an issue for the API.
+- sent a PR for the API.
+- attended a GSoC open session.
+- looked into the PR assigned by Mona.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
