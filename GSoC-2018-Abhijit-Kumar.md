@@ -210,6 +210,7 @@ no lagging as of now.
 - sent a PR for the API.
 - attended a GSoC open session.
 - looked into the PR assigned by Mona.
+- attened GSoC happy hour.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
