@@ -268,9 +268,6 @@ In Time
 1. Weekly project meeting (June 3rd 2018)
 1. Updated Wiki Report for week 6 (coding week 3) (June 3rd 2018)
 1. Attended 1:1 with Nida (June 3rd 2018)
-1. Explained what happened that I missed two meetings
-1. Discussed time challenges and possible improvements for the next week
-1. Set fixed time for weekly 1:1 with Nida
 1. Scheduled fixed 1:1 decided in meeting with Nida [Sundays after Infrastructure meeting](June 3rd 2018)
 1. Updated calendar with new meeting times as jointly decided (June 3rd 2018)
 1. Made [what-has-changed video](https://youtu.be/GM75pzltD1Q) for week 3 (June 4th 2018)
