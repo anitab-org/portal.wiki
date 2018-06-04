@@ -205,7 +205,7 @@ N/A
 In Time
 
 
-### Weekly Status Report for Week 5 (Coding - First Week)
+### Weekly Status Report for Week 5 (Coding - Second Week)
 
 1. Created task for week in timeline deliverables (21st May 2018)
 1. Created live demo video for week one report (21st May 2018)
@@ -220,7 +220,7 @@ In Time
 1. Adjusted week two PR to accommodate reviews (May 25th 2018)
 1. Completed week  two task [PR]() (May 26th 2018) 
 1. Attended First 1:1 with Nida (May 28th 2018)
-1. Made what has changed [video](https://youtu.be/yPPU_lpKwNc) for week two blog report (May 28th 2018)
+1. Made [what-has-changed video](https://youtu.be/yPPU_lpKwNc) for week two blog report (May 28th 2018)
 1. Published week two blog report (May 28th 2018)
 1. Attended 1:1 with Prachi (May 29th 2018)
 1. Created coding week 3 tasks / Updated timeline document (May 30th 2018)
@@ -251,6 +251,59 @@ N/A
 1. Attend GSoC Happy Hours
 1. Publish coding week 3 (week 6) change log
 1. Update Reports 
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+### Weekly Status Report for Week 6 (Coding - Third Week)
+
+1. Updated wiki report for week 5 (coding week 2) (May30th 2018)
+1. Completed 40% coding for  week 3 task (th May 2018)
+1. Attended 1:1 with Meha (31st May 2018)
+1. Scheduled meeting with Nida (June 1st 2018)
+1. GSoC Attended hours (June 1st 2018)
+1. Completed coding week 3 task (June 1st 2018)
+1. Submitted coding week 3 PR [#414](https://github.com/systers/portal/pull/414) (June 3rd 2018)
+1. Weekly project meeting (June 3rd 2018)
+1. Updated Wiki Report for week 6 (coding week 3) (June 3rd 2018)
+1. Attended 1:1 with Nida (June 3rd 2018)
+1. Explained what happened that I missed two meetings
+1. Discussed time challenges and possible improvements for the next week
+1. Set fixed time for weekly 1:1 with Nida
+1. Scheduled fixed 1:1 decided in meeting with Nida [Sundays after Infrastructure meeting](June 3rd 2018)
+1. Updated calendar with new meeting times as jointly decided (June 3rd 2018)
+1. Made [what-has-changed video](https://youtu.be/GM75pzltD1Q) for week 3 (June 4th 2018)
+1. Published [week 3 report blog](https://www.probewrite.com/en/articles/73/gsoc-coding-week-3-report-systers) (June 4th 2018)
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+WRITING CAs
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. Create task for coding week 4 (week 7)
+1. Create issue for task, update timeline document
+1. Attend Project Meetings
+1. Attend all 1:1s
+1. Attend GSoC Happy Hours/Extra Meetings 
+1. Complete week 7's task
+1. Publish report blog (and video)
+
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+TBA
 
 **How does your progress compare to your project schedule?**
 
