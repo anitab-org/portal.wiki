@@ -259,7 +259,7 @@ In Time
 ### Weekly Status Report for Week 6 (Coding - Third Week)
 
 1. Updated wiki report for week 5 (coding week 2) (May30th 2018)
-1. Completed 40% coding for  week 3 task (th May 2018)
+1. Completed 40% coding for  week 3 task (30th May 2018)
 1. Attended 1:1 with Meha (31st May 2018)
 1. Scheduled meeting with Nida (June 1st 2018)
 1. GSoC Attended hours (June 1st 2018)
