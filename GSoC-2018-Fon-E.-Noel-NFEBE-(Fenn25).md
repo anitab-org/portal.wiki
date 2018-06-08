@@ -305,3 +305,47 @@ TBA
 **How does your progress compare to your project schedule?**
 
 In Time
+
+### Weekly Status Report for Week 7 (Coding - Fourth Week)
+
+1. Updated wiki report for week 6 (June 4th 2018)
+1. Hosted 1:1 with Prachi (June 5th 2018)
+1. Review github issues as required in different cases [PR #415](https://github.com/systers/portal/pull/415) (June 5th 2018)
+1. Hosted weekly meeting with Nida only (June 6th 2018)
+1. Rescheduled weekly (once) and updated calendar for unsynchronised additions (June 6th 2018)
+1. Final review on PR #415, review Test Snippet sent in my Abhijit (June 6th 2018)
+1. Amended PR [#407](https://github.com/systers/portal/pull/407) to accommodate reviews.
+1. Hyperkitty environment setup and updates (June 6th 2018)
+1. Created issue [#12](https://github.com/systers/hyperkitty/issues/12)  (June 6th 2018)
+1. Submitted week 7 [PR (1) #13](https://github.com/systers/hyperkitty/pull/13) (June 7th 2018)
+1. Created issue [#14](https://github.com/systers/hyperkitty/issues/14) to advance work on PR (June 7th 2018)
+1. Attended Open Community session (June 7th 2018)
+1. Hosted rescheduled project meeting and updated timeline together with Nida (June 7th 2018)
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. Attend Project Meetings
+1. Attend all 1:1s
+1. Complete week's 7 issues
+1. Publish report blog for week 7
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+TBA
+
+**How does your progress compare to your project schedule?**
+
+In Time
