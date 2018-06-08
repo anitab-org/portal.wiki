@@ -241,9 +241,10 @@ no lagging as of now.
 #### What have you accomplished this week (list specific items accomplished)?
 
 - published a blog on the third Coding week.
-- created an issue for testing the API.
+- added code for testing the API.
 - attended the team weekly meeting.
 - attended 1:1 with Yatna.
+- attended 1:1 with Prachi.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
