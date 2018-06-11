@@ -273,7 +273,35 @@ Next week I plan to attend project meets,team building sessions and sent PRs for
 
 no lagging as of now.
 
+### Weekly Status Report for Week 8
+#### What have you accomplished this week (list specific items accomplished)?
 
+- published a blog on the fourth Coding week.
+- changed function based views of the API to class based views.
+- added a new get function to the API view.
+
+#### What issues or roadblocks have you encountered this week?
+-N.A.-
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+Next week I plan to attend project meets,team building sessions and sent PRs for my planned issues.
+
+#### How does your progress compare to your project schedule?
+
+no lagging as of now.
 
 
 
