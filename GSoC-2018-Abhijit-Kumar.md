@@ -278,6 +278,10 @@ no lagging as of now.
 - published a blog on the fourth Coding week.
 - changed function based views of the API to class based views.
 - added a new get function to the API view.
+- attended the Portal weekly meet.
+- presented a demo for the first evaluation.
+- filled the review for the first evaluation.
+- attended 1:1 with Yatna.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
