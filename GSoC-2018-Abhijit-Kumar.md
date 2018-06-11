@@ -245,6 +245,9 @@ no lagging as of now.
 - attended the team weekly meeting.
 - attended 1:1 with Yatna.
 - attended 1:1 with Prachi.
+- attended 1:1 with Poojitha.
+- attended 1:1 with Mona.
+- resolved merge conflicts of an older issue.
 - amended my blogs as per Mona's suggestion.
 
 #### What issues or roadblocks have you encountered this week?
