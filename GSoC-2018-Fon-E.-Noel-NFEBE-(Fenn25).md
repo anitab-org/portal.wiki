@@ -349,3 +349,50 @@ TBA
 **How does your progress compare to your project schedule?**
 
 In Time
+
+### Weekly Status Report for Week 8 (Coding - Fifth Week)
+
+1. Created issues for synchronisation (update with main) of mailman3 issue [27](https://github.com/systers/mailman3/issues/27) and issue [28](https://github.com/systers/mailman3/issues/28) [mailman3] (June 8th 2018)
+1. Created issues for synchronisation of Postorius issue [23](https://github.com/systers/postorius/issues/23) and issue [24](https://github.com/systers/postorius/issues/24) [Postorius] (June 8th 2018)
+1. Prepared slides for live demonstration in next project meeting (June 9th 2018)
+1. Hosted 1:1 with Nida(June 10th 2018)
+1. Attended weekly project meeting [postponed] (June 11th 2018)
+1. Published blog post for week  7 (June 11th 2018) 
+1. Updated PR [#414](https://github.com/systers/portal/pull/414) according to specifications from Meha (June 11th 2018)
+1. Integrated Zenhub/Setup Zenhub (June 11th 2018)
+1. Attended weekly project meeting (June 11th 2018)
+1. Reviewed/tested locally PR [393](https://github.com/systers/portal/pull/393) [Portal] (June 12th 2018)
+1. Cleaned hyperkitty github for merged branches (June 12th 2018)
+1. Created issue [#15](https://github.com/systers/hyperkitty/issues/15) to replace gitlab-ci with travis on Hyperkitty [Hyperkitty] (June 13th 2018) 
+1. Submitted weekly PR [#16](https://github.com/systers/hyperkitty/pull/16) for hyperkitty localization [Hyperkitty] (June 14th 2018)
+1. Attended community open session (June 14th 2018)
+1. Hosted 1:1 with Meha (June 14th 2018)
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1. Complete second PR for week 7
+1. Publish report blog for week 7
+1. Attend project meetings
+1. Respond to reviews for week 1st PR 
+1. Decide issue/Update timeline document
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+TBA
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
