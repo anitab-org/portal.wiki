@@ -282,6 +282,8 @@ no lagging as of now.
 - presented a demo for the first evaluation.
 - filled the review for the first evaluation.
 - attended 1:1 with Yatna.
+- attended the GSoC open session.
+- attended 1:1 with Prachi.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
