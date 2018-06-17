@@ -284,6 +284,7 @@ no lagging as of now.
 - attended 1:1 with Yatna.
 - attended the GSoC open session.
 - attended 1:1 with Prachi.
+- attended 1:1 with Poojitha.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
@@ -309,16 +310,30 @@ Next week I plan to attend project meets,team building sessions and sent PRs for
 no lagging as of now.
 
 
+### Weekly Status Report for Week 9
+#### What have you accomplished this week (list specific items accomplished)?
 
+-updated the 1:1 meeting minutes..
 
+#### What issues or roadblocks have you encountered this week?
+-N.A.-
 
+#### Have they been resolved, and if so, how?
 
+-N.A-
 
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
 
+-N.A-
 
+#### Is further assistance necessary to resolve existing issues?
 
+No
 
+#### What do you plan to accomplish next week?
 
+Next week I plan to attend project meets,team building sessions and sent PRs for my planned issues.
 
+#### How does your progress compare to your project schedule?
 
-
+no lagging as of now.
