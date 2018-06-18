@@ -313,7 +313,11 @@ no lagging as of now.
 ### Weekly Status Report for Week 9
 #### What have you accomplished this week (list specific items accomplished)?
 
--updated the 1:1 meeting minutes..
+- updated the 1:1 meeting minutes.
+- published a blog for the fifth coding week.
+- amended the blog as per Mona's suggestions.
+- amended the browse button PR as per the suggestions.
+
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
