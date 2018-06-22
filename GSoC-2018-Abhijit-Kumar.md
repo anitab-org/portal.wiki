@@ -321,6 +321,7 @@ no lagging as of now.
 - reviewed a newcomer's PR.
 - attended the GSoC open session.
 - attended the resume review session.
+- attended the GSoC happy hour.
 
 
 #### What issues or roadblocks have you encountered this week?
