@@ -285,14 +285,7 @@ N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-1. Create task for coding week 4 (week 7)
-1. Create issue for task, update timeline document
-1. Attend Project Meetings
-1. Attend all 1:1s
-1. Attend GSoC Happy Hours/Extra Meetings 
-1. Complete week 7's task
-1. Publish report blog (and video)
-
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
@@ -300,7 +293,13 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-TBA
+1. Create task for coding week 4 (week 7)
+1. Create issue for task, update timeline document
+1. Attend Project Meetings
+1. Attend all 1:1s
+1. Attend GSoC Happy Hours/Extra Meetings 
+1. Complete week 7's task
+1. Publish report blog (and video)
 
 **How does your progress compare to your project schedule?**
 
@@ -333,10 +332,7 @@ N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-1. Attend Project Meetings
-1. Attend all 1:1s
-1. Complete week's 7 issues
-1. Publish report blog for week 7
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
@@ -344,7 +340,10 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-TBA
+1. Attend Project Meetings
+1. Attend all 1:1s
+1. Complete week's 7 issues
+1. Publish report blog for week 7
 
 **How does your progress compare to your project schedule?**
 
@@ -378,11 +377,7 @@ N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-1. Complete second PR for week 7
-1. Publish report blog for week 7
-1. Attend project meetings
-1. Respond to reviews for week 1st PR 
-1. Decide issue/Update timeline document
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
@@ -390,9 +385,59 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-TBA
+1. Complete second PR for week 7
+1. Publish report blog for week 7
+1. Attend project meetings
+1. Respond to reviews for week 1st PR 
+1. Decide issue/Update timeline document
 
 **How does your progress compare to your project schedule?**
 
 In Time
 
+
+### Weekly Status Report for Week 9 (Coding - Sixth Week)
+
+1. Submitted 2nd PR or week 8 on Hyperkitty (June 16th 2018)
+1. Hosted project meeting for CI/CD and Timeline adjustments (June 16th 2018)
+1. Adjusted meeting dates for phase II (June 16th 2018)
+1. Attended InfraWeb project meeting (June 17th 2018)
+1. Updated PR [#16](https://github.com/systers/hyperkitty/pull/16) for week 8 (June 17th 2018)
+1. Adjusted PR [#17](https://github.com/systers/hyperkitty/pull/17) to incorporate reviews, particularly on tox integration (June 17th 2018)
+1. Updated timeline document (June 18th 2018)
+1. Published week 8 (coding week 5) blog  (June 18th 2018) 
+1. Created issues for week 9 (June 19th 2018)
+1. Updated timeline document (June 19th 2018)
+1. Attended weekly project meeting (June 19th 2018) 
+1. Submitted week 9 PR(1) [#420](https://github.com/systers/portal/pull/420) (June 20th 2018)
+1. Submitted week 9 PR(2) [#421](https://github.com/systers/portal/pull/421) for week 6 (June 21st 2018)
+1. Attended community open session (June 21st 2018) 
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Complete setup for coveralls on Portal
+1. Complete codacy configuration
+1. Attend project meetings
+1. Adjust PRs according to reviews 
+1. Write blog post, update wiki report and do check-ins
+1. Attend GSoC Happy hours and community open session
+
+**How does your progress compare to your project schedule?**
+
+In Time
