@@ -317,6 +317,10 @@ no lagging as of now.
 - published a blog for the fifth coding week.
 - amended the blog as per Mona's suggestions.
 - amended the browse button PR as per the suggestions.
+- amended the API PR as per Poojitha's suggestion.
+- reviewed a newcomer's PR.
+- attended the GSoC open session.
+- attended the resume review session.
 
 
 #### What issues or roadblocks have you encountered this week?
