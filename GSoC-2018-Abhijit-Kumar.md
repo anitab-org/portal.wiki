@@ -129,7 +129,7 @@ no lagging as of now.
 - attended the VMS weekly meet.
 - discussed about the API creation to communicate with VMS.
 - sent a PR for my first issue.
-- wrote a blog on the first coding week.
+- wrote a [blog](https://medium.com/@f2016826/gsoc-first-coding-week-8170a7908893) on the first coding week.
 - created my next issue.
 - attended the GSoC happy hour.
 - had a 1:1 with Mona.
@@ -204,7 +204,7 @@ no lagging as of now.
 ### Weekly Status Report for Week 6
 #### What have you accomplished this week (list specific items accomplished)?
 
-- published a blog on the Second Coding week.
+- published a [blog](https://medium.com/@f2016826/second-coding-week-93d7e7c5c48e) on the Second Coding week.
 - created an issue for the API.
 - sent a PR for the API.
 - attended a GSoC open session.
@@ -239,7 +239,7 @@ no lagging as of now.
 ### Weekly Status Report for Week 7
 #### What have you accomplished this week (list specific items accomplished)?
 
-- published a blog on the third Coding week.
+- published a [blog](https://medium.com/@f2016826/third-coding-week-6c710e90f1f5) on the third Coding week.
 - added code for testing the API.
 - attended the team weekly meeting.
 - attended 1:1 with Yatna.
@@ -275,7 +275,7 @@ no lagging as of now.
 ### Weekly Status Report for Week 8
 #### What have you accomplished this week (list specific items accomplished)?
 
-- published a blog on the fourth Coding week.
+- published a [blog](https://medium.com/@f2016826/fourth-coding-week-86f22f92944) on the fourth Coding week.
 - changed function based views of the API to class based views.
 - added a new get function to the API view.
 - attended the Portal weekly meet.
@@ -314,7 +314,7 @@ no lagging as of now.
 #### What have you accomplished this week (list specific items accomplished)?
 
 - updated the 1:1 meeting minutes.
-- published a blog for the fifth coding week.
+- published a [blog](https://medium.com/@f2016826/fifth-coding-week-4e6d16a83633) for the fifth coding week.
 - amended the blog as per Mona's suggestions.
 - amended the browse button PR as per the suggestions.
 - amended the API PR as per Poojitha's suggestion.
@@ -351,12 +351,13 @@ no lagging as of now.
 ### Weekly Status Report for Week 10
 #### What have you accomplished this week (list specific items accomplished)?
 
-- published a blog for the sixth coding week.
+- published a [blog](https://medium.com/@f2016826/sixth-coding-week-4a8a46d01e1a) for the sixth coding week.
 - sent a PR for the navigation bar.
 - attended the Portal Weekly meet.
 - had a 1:1 with Poojitha.
 - had a 1:1 with Yatna.
-- resolved merge conflicts of an old Pr.
+- resolved merge conflicts of an old PR.
+- updated the Portal meeting minutes.
 
 
 #### What issues or roadblocks have you encountered this week?
