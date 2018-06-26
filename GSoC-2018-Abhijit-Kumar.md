@@ -356,6 +356,7 @@ no lagging as of now.
 - attended the Portal Weekly meet.
 - had a 1:1 with Poojitha.
 - had a 1:1 with Yatna.
+- resolved merge conflicts of an old Pr.
 
 
 #### What issues or roadblocks have you encountered this week?
