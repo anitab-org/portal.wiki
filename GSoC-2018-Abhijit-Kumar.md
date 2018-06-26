@@ -322,6 +322,7 @@ no lagging as of now.
 - attended the GSoC open session.
 - attended the resume review session.
 - attended the GSoC happy hour.
+- attended the Portal Weekly meet.
 
 
 #### What issues or roadblocks have you encountered this week?
@@ -351,6 +352,10 @@ no lagging as of now.
 #### What have you accomplished this week (list specific items accomplished)?
 
 - published a blog for the sixth coding week.
+- sent a PR for the navigation bar.
+- attended the Portal Weekly meet.
+- had a 1:1 with Poojitha.
+- had a 1:1 with Yatna.
 
 
 #### What issues or roadblocks have you encountered this week?
