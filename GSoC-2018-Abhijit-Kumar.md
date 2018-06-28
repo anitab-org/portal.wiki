@@ -357,7 +357,10 @@ no lagging as of now.
 - had a 1:1 with Poojitha.
 - had a 1:1 with Yatna.
 - resolved merge conflicts of an old PR.
-- updated the Portal meeting minutes.
+- updated the Portal meeting minutes. 
+- attended the community open session.
+- created an issue for the VMS_API documentation.
+- sent a PR for adding the VMS API documentation to the portal docs.
 
 
 #### What issues or roadblocks have you encountered this week?
