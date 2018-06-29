@@ -441,3 +441,49 @@ N/A
 **How does your progress compare to your project schedule?**
 
 In Time
+
+
+### Weekly Status Report for Week 10 (Coding - Seventh Week)
+
+1. Attended CV review session (June 22nd 2018)
+1. Attended weekly project meeting (June 24th 2018)
+1. Hosted 1:1 with Nida (June 24th 2018)
+1. Adjusted timeline/removed mistakes (June 24th 2018)
+1. Published coding [week 6 report blog](https://www.probewrite.com/en/articles/76/gsoc-coding-week-6-report-systers) (June 24th 2018) 
+1. Send in PR (1) [#20](https://github.com/systers/mailman3/issues/20) for week 10 (June 25th 2018)
+1. Hosted weekly project meeting (June 24th 2018)
+1. Added documentation for Jenkins installation, as an addition to PR [#420](https://github.com/systers/portal/pull/420) (June 25th 2018)
+1. Created issues for codacy configuration additions and communication channel updates in Portal (June 25th 2018)
+1. Sent PR (2) [#426](https://github.com/systers/portal/pull/426) for week 10 (June 28th 2018)
+1. Attended community open session (June 28th 2018)
+1. Reviewed issues [#428](https://github.com/systers/portal/pull/428), [#421](https://github.com/systers/portal/pull/421), [#426](https://github.com/systers/portal/pull/426) (June 29th 2018)
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Configure Jenkins on Hyperkitty
+1. Complete changes/updates for last week's codacy changes
+1. Attend project meetings
+1. Adjust PRs according to reviews 
+1. Write blog post, update wiki report and do checkins
+1. Attend GSoC Happy hours and community open session
+
+**How does your progress compare to your project schedule?**
+
+In Time
