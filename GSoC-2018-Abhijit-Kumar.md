@@ -361,6 +361,8 @@ no lagging as of now.
 - attended the community open session.
 - created an issue for the VMS_API documentation.
 - sent a PR for adding the VMS API documentation to the portal docs.
+- attended the GSoC happy hour.
+- documented the distance feature.
 
 
 #### What issues or roadblocks have you encountered this week?
