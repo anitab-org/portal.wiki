@@ -491,12 +491,13 @@ In Time
 
 ### Weekly Status Report for Week 11 (Coding - Seventh Week)
 
-1. Updated Wiki reports (June 29th 2018)
+1. Updated Wiki reports (July 29th 2018)
 1. Attended weekly project meeting (June 1st 2018)
-1. Observed automated testing repo for detailedly for cleaning (deletion) and possible transfers that can be done [Transfer for MACC test was considered] (June 1st 2018)
-1. Started standards documents for python repositories (June 2nd 2018)
+1. Observed automated testing repo for detailedly for cleaning (deletion) and possible transfers that can be done [Transfer for MACC test was considered] (July 1st 2018)
+1. Started standards documents for python repositories (July 2nd 2018)
 1. Published blog post (June 2nd 2018)
-1. Made a shortlist of python repos and specified those requiring more work (June 2nd 2018)
+1. Made a shortlist of python repos and specified those requiring more work (July 2nd 2018)
+1. Hosted weekly team meeting (July 3rd 2018)
 1. Added python standards document; Initial version including 3 sections (July 3rd 2018)
 1. Submitted PR [#22]((https://github.com/systers/hyperkitty/pull/22)), for the update of issue #1 on Hyperkitty [In progress] (July 3rd 2018)
 1. Added 3 more sections to python standards document (PR) (June 4th 2018)
