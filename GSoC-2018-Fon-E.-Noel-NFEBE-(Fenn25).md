@@ -487,3 +487,52 @@ N/A
 **How does your progress compare to your project schedule?**
 
 In Time
+
+
+### Weekly Status Report for Week 11 (Coding - Seventh Week)
+
+1. Updated Wiki reports (June 29th 2018)
+1. Attended weekly project meeting (June 1st 2018)
+1. Observed automated testing repo for detailedly for cleaning (deletion) and possible transfers that can be done [Transfer for MACC test was considered] (June 1st 2018)
+1. Started standards documents for python repositories (June 2nd 2018)
+1. Published blog post (June 2nd 2018)
+1. Made a shortlist of python repos and specified those requiring more work (June 2nd 2018)
+1. Added python standards document; Initial version including 3 sections (July 3rd 2018)
+1. Submitted PR [#22]((https://github.com/systers/hyperkitty/pull/22)), for the update of issue #1 on Hyperkitty [In progress] (July 3rd 2018)
+1. Added 3 more sections to python standards document (PR) (June 4th 2018)
+1. Setup and configured MACC on local environment (July 4th 2018)
+1. Created issues [#363](https://github.com/systers/macc/issues/363) and [#364](https://github.com/systers/macc/issues/364) for MACC (July 4th 2018)
+1. Submitted PR [#365](https://github.com/systers/macc/pull/365) for transfer of tests from automated-testing (July 5th 2018)
+1. Attended community open session (July 5th 2018)
+
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Complete bugs on week 11 issues
+1. Continue, test transfer and addition for MACC repository
+1. Clean up git repos, since all mentors are now available
+1. Attend project meetings
+1. Adjust PRs according to reviews 
+1. Write blog post, update wiki report and do checkins
+1. Attend GSoC Happy hours and community open session
+
+**How does your progress compare to your project schedule?**
+
+In Time
