@@ -499,7 +499,7 @@ In Time
 1. Made a shortlist of python repos and specified those requiring more work (July 2nd 2018)
 1. Hosted weekly team meeting (July 3rd 2018)
 1. Added python standards document; Initial version including 3 sections (July 3rd 2018)
-1. Submitted PR [#22]((https://github.com/systers/hyperkitty/pull/22)), for the update of issue #1 on Hyperkitty [In progress] (July 3rd 2018)
+1. Submitted PR [#22](https://github.com/systers/hyperkitty/pull/22), for the update of issue #1 on Hyperkitty [In progress] (July 3rd 2018)
 1. Added 3 more sections to python standards document (PR) (June 4th 2018)
 1. Setup and configured MACC on local environment (July 4th 2018)
 1. Created issues [#363](https://github.com/systers/macc/issues/363) and [#364](https://github.com/systers/macc/issues/364) for MACC (July 4th 2018)
