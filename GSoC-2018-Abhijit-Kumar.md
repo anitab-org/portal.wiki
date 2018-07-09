@@ -389,7 +389,7 @@ Next week I plan to attend project meets,team building sessions and sent PRs for
 no lagging as of now.
 
 
-### Weekly Status Report for Week 10
+### Weekly Status Report for Week 11
 #### What have you accomplished this week (list specific items accomplished)?
 
 - published a [blog](https://medium.com/@f2016826/seventh-coding-week-d7abe353792b) for the seventh coding week.
@@ -426,7 +426,7 @@ Next week I plan to attend project meets,team building sessions and sent PRs for
 
 no lagging as of now.
 
-### Weekly Status Report for Week 11
+### Weekly Status Report for Week 12
 #### What have you accomplished this week (list specific items accomplished)?
 
 - published a [blog](https://medium.com/@f2016826/eighth-coding-week-75b94d7f9c78) for the eighth coding week.
