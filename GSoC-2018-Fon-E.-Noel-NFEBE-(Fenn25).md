@@ -537,3 +537,52 @@ N/A
 **How does your progress compare to your project schedule?**
 
 In Time
+
+
+### Weekly Status Report for Week 12 (Coding - Eight Week)
+
+1. Attended weekly infraweb meeting (July 8th, 2018)
+1. Hosted 1:1 with Meha (July 8th, 2018)
+1. Updated timeline document (July 8th, 2018)
+1. Finalized PR [#365](https://github.com/systers/macc/pull/365), tests working properly (July 8th, 2018)
+1. Publish week 11 blog post (July 9th, 2018)
+1. Attended 1:1 with Meha (July 9th, 2018)
+1. Submitted PR [#367](https://github.com/systers/macc/pull/367) - integrating Pytest (July 9th, 2018)
+1. Went through open PRs and took necessary actions (July 10th, 2018)
+1. Hosted Weekly Meeting (July 10th, 2018)
+1. Submitted PR [#369](https://github.com/systers/macc/pull/369) [In progress] (July 11th, 2018)
+1. Completed mentor evaluation (July 11th, 2018)
+1. Made adjustment of 10/12 tests for PR #369 (July 12th, 2018)
+1. Incorporated reviews/add replies to discussions on open PRs (July 12th, 2018)
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Finalize week 12 issues
+1. Act on reviews
+1. Add testing section for standards doc
+1. Attend project meetings
+1. Adjust PRs according to reviews 
+1. Write blog post, update wiki report and do checkins
+1. Attend GSoC Happy hours and community open session
+1. Create issues for week 13
+
+**How does your progress compare to your project schedule?**
+
+In Time
