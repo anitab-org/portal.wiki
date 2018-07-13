@@ -432,7 +432,11 @@ no lagging as of now.
 - published a [blog](https://medium.com/@f2016826/eighth-coding-week-75b94d7f9c78) for the eighth coding week.
 - finished with search features.
 - updated the meeting minutes.
-
+- finished with the filter feature.
+- created an issue for the Search feature.
+- sent a PR for the search feature.
+- attended the GSoC happy hour.
+- updated the meeting minutes.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
