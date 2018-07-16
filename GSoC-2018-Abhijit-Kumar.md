@@ -470,7 +470,7 @@ no lagging as of now.
 #### What have you accomplished this week (list specific items accomplished)?
 
 - drafted my deliverables.
-- published a blog[https://medium.com/@f2016826/ninth-coding-week-206bd984016d] for the ninth coding week.
+- published a [blog](https://medium.com/@f2016826/ninth-coding-week-206bd984016d) for the ninth coding week.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
