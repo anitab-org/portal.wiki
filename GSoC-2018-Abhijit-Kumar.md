@@ -471,6 +471,12 @@ no lagging as of now.
 
 - drafted my deliverables.
 - published a [blog](https://medium.com/@f2016826/ninth-coding-week-206bd984016d) for the ninth coding week.
+- Attended the community open session.
+- Attended the GSoC Happy hour.
+- Ammended my PRs as per mentors'suggestions.
+- solved the codacy error in the search feature PR.
+- Created an issue for login via facebook,twitter, google and github.
+- Sent a PR for login via facebook, twitter, google, github.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
