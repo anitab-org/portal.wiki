@@ -514,6 +514,7 @@ no lagging as of now.
 - solved the en-us error in the search feature PR.
 - Attended the Portal Weekly meet.
 - had a 1:1 with Yatna.
+- Gave a demo of phase 1 and 2.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
