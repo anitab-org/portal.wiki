@@ -13,6 +13,7 @@
 | Friday   | 8:00AM-10:00AM,10:30PM-2:00AM        | | Slack, TBD |
 | Saturday  | 10:00PM-2:00AM       |         | Slack, TBD |
 | Sunday    | 7:30PM-8:00PM         | 1:1 with Poojitha         | Slack, Hangouts |
+| Sunday    | 9:00OM-9:30PM         | 1:1 With Vaibhavi         | Slack, Hangouts |
 | Sunday    | 10:00PM-2:00AM         |         | Slack, TBD |
 
 ## Short Bio
