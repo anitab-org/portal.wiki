@@ -515,6 +515,10 @@ no lagging as of now.
 - Attended the Portal Weekly meet.
 - had a 1:1 with Yatna.
 - Gave a demo of phase 1 and 2.
+- created an issue and sent a PR for a bug.
+- created an issue and sent a PR for adding end date field
+  to meetups and sending both end date and description via the API.
+- had a 1:1 with Poojitha.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
