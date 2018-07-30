@@ -508,7 +508,7 @@ no lagging as of now.
 ### Weekly Status Report for Week 14
 #### What have you accomplished this week (list specific items accomplished)?
 
-- published a [blog](https://medium.com/@f2016826/tenth-coding-week-cddef7e785d1) for the ninth coding week.
+- published a [blog](https://medium.com/@f2016826/tenth-coding-week-cddef7e785d1) for the tenth coding week.
 - Attended the community open session.
 - Attended the GSoC Happy hour.
 - Ammended my PRs as per mentors'suggestions.
