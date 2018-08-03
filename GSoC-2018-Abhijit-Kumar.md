@@ -552,6 +552,11 @@ no lagging as of now.
 - Attended the Portal Weekly meet.
 - had a 1:1 with Yatna.
 - sent a PR for adding ID to meetups
+- had a 1:1 with Prachi.
+- created an issue and sent a PR for email notifications.
+- wrote tests for notifications.
+- changed function based views to class based views for the search feature.
+- wrote tests for the search feature.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
