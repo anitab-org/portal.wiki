@@ -520,6 +520,7 @@ no lagging as of now.
 - created an issue and sent a PR for adding end date field
   to meetups and sending both end date and description via the API.
 - had a 1:1 with Poojitha.
+- had a 1:1 with Vaibhavi.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
