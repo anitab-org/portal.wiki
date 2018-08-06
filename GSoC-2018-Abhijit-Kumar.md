@@ -558,6 +558,7 @@ no lagging as of now.
 - wrote tests for notifications.
 - changed function based views to class based views for the search feature.
 - wrote tests for the search feature.
+- changed the post parameter to ID.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
