@@ -583,3 +583,39 @@ Next week I plan to attend project meets,team building sessions and sent PRs for
 
 no lagging as of now.
 
+### Weekly Status Report for Week 16
+#### What have you accomplished this week (list specific items accomplished)?
+
+- published a [blog](https://medium.com/@f2016826/twelfth-week-of-coding-ca5cc86b725d) for the twelfth coding week.
+- Attended the Portal Weekly meet.
+- had a 1:1 with Yatna.
+- had a 1:1 with Poojitha
+- sent a PR for adding end time to meetups model.
+- Amended PRs as per mentors' suggestions.
+- resolved merge conflicts in the PRs.
+
+#### What issues or roadblocks have you encountered this week?
+-N.A.-
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+Next week I plan to attend project meets,team building sessions and sent PRs for my planned issues.
+
+#### How does your progress compare to your project schedule?
+
+no lagging as of now.
+
+
+
