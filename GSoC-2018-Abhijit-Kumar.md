@@ -593,6 +593,7 @@ no lagging as of now.
 - sent a PR for adding end time to meetups model.
 - Amended PRs as per mentors' suggestions.
 - resolved merge conflicts in the PRs.
+- gave my final demo for GSoC.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
