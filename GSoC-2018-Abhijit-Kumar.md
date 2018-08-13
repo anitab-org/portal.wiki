@@ -594,6 +594,7 @@ no lagging as of now.
 - Amended PRs as per mentors' suggestions.
 - resolved merge conflicts in the PRs.
 - gave my final demo for GSoC.
+- updated the meeting minutes.
 
 #### What issues or roadblocks have you encountered this week?
 -N.A.-
