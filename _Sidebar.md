@@ -11,7 +11,7 @@
 
 **Outreachy Interns**
 
-* [2017 - Poojitha](Outreachy-September-'17---Round-15-Work:-Portal-%5BPoojitha%5D)
+* [2017 - Poojitha](https://github.com/systers/portal/wiki/Outreachy-September-'17---Round-15-Work:-Portal-%5BPoojitha%5D)
 
 **GSoC Students**
 
