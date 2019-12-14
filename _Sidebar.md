@@ -21,4 +21,3 @@
 * [2015 - Anjali Shally & Shaifali Agrawal](GSoC-2015-Anjali-Shally-&-Shaifali-Agrawal)
 * [2014 - Shwetambara Srivastava, Ana Balica, Chitra Khatwani](GSoC-2014-Shwetambara-Srivastava,-Ana-Balica,-Chitra-Khatwani)
 * [GSoC All Final Reports](GSoC-All-Final-Reports)
-* [...](link)
