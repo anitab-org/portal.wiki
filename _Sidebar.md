@@ -14,7 +14,7 @@
 * [2017 - Poojitha](https://github.com/systers/portal/wiki/Outreachy-September-'17---Round-15-Work:-Portal-%5BPoojitha%5D)
 
 **GSoC Students**
-
+* [2018 - Ritwick Raj](GSoC-2020-Ritwick-Raj)
 * [2018 - Abhijit Kumar](GSoC-2018-Abhijit-Kumar)
 * [2018 - Fon E. Noel NFEBE](GSoC-2018-Fon-E.-Noel-NFEBE-(Fenn25))
 * [2016 - Payal Chaudhary & Amrutha Sangeeth](GSoC-2016-Payal-Chaudhary-&-Amrutha-Sangeeth)
