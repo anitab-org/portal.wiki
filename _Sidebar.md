@@ -3,7 +3,7 @@
 * [Home](home)
 * [About Systers](http://systers.io/)
 * [Getting Started](https://github.com/systers/portal/issues?q=is%3Aopen+is%3Aissue+label%3AFirst-Timers-Only)
-* [How to Contribute](https://github.com/systers/portal/blob/develop/CONTRIBUTING.md)
+* [How to Contribute](https://github.com/anitab-org/portal/wiki/How-to-Contribute)
     * [Commit Message Style Guide](https://github.com/anitab-org/portal/wiki/Commit-Message-Style-Guide)
     * [Maintainer Guidelines](https://github.com/anitab-org/portal/wiki/Maintainer-Guidelines)
 
