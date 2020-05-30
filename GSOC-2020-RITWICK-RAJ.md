@@ -9,16 +9,16 @@ I am a second year student at Jadavpur University,India pursuing B.E in Informat
 # Work Hours
 | Days      |  Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    |  10:30PM - 11:30PM         |Team Building | Zulip, Hangouts |
+| Monday    |  10:30PM - 11:30PM         |Portal Weekly Session | Zulip, Hangouts |
 | Tuesday   |  2:00PM - 4:00PM        | | |
 | Tuesday |  10:00PM - 2:00AM       | | |
 | Wednesday   |  2:00PM - 4:00PM        | | |
-| Wednesday    |  10:30PM - 11:30PM       |Team Meeting | Hangouts |
+| Wednesday    |  10:30PM - 11:30PM       || |
 | Wednesday   |  11:30PM - 2:00AM       | | |
-| Thursday   |  11:00PM - 12:00AM          | One-Off Meeting| Hangouts |
+| Thursday   |  11:00PM - 12:00AM          | |  |
 | Thursday  |  12:00AM - 2:00AM       | | |
-| Friday  |  2:00PM - 4:00PM        | | |
-| Friday   |  10:00PM - 10:30PM     | 1:1 With Sammy| Hangouts |
+| Friday  |  8:00PM - 8:30PM        |1:1 With May |Hangouts |
+| Friday   |  10:00PM - 10:30PM     | 3:1 With Mentors| Hangouts |
 | Saturday  |  9:30PM - 1:30AM       | | |
-| Saturday   |  9:00PM - 9:30PM     |1:1 With Sakshi | Hangouts |
+| Saturday   |  9:00PM - 9:30PM     | |  |
 | Sunday   |  10:00PM - 12:00AM       | | |
