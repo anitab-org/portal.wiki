@@ -1,5 +1,5 @@
 # Ritwick Raj
-I shall be working on enhancing the Systers Portal under the mentorship of [May](https://github.com/mayburgos) , [Sakshi](https://github.com/sakshi1499) and [Sammy](https://github.com/sammy1997) .
+I shall be working on enhancing the Systers Portal under the mentorship of [May](https://github.com/mayburgos) , [Sakshi](https://github.com/sakshi1499), [Sammy](https://github.com/sammy1997) and [Sanket](https://github.com/SanketDG) .
 # About me
 I am a second year student at Jadavpur University,India pursuing B.E in Information Technology.I have experience with a few programming languages including Python, Javascript and C++. Apart from coding I am a bibliophile and also love to spend time with some quality music and my guitar.
 
@@ -9,7 +9,7 @@ I am a second year student at Jadavpur University,India pursuing B.E in Informat
 # Work Hours
 | Days      |  Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    |  10:30PM - 11:30PM         |Portal Weekly Session | Zulip, Hangouts |
+| Monday    |  10:30PM - 11:30PM         |Portal Weekly Session |Hangouts |
 | Tuesday   |  2:00PM - 4:00PM        | | |
 | Tuesday |  10:00PM - 2:00AM       | | |
 | Wednesday   |  2:00PM - 4:00PM        | | |
