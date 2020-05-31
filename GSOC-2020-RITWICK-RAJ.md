@@ -18,7 +18,7 @@ I am a second year student at Jadavpur University,India pursuing B.E in Informat
 | Thursday   |  11:00PM - 12:00AM          | |  |
 | Thursday  |  12:00AM - 2:00AM       | | |
 | Friday  |  8:00PM - 8:30PM        |1:1 With May |Hangouts |
-| Friday   |  10:00PM - 10:30PM     | 3:1 With Mentors| Hangouts |
-| Saturday  |  9:30PM - 1:30AM       | | |
-| Saturday   |  9:00PM - 9:30PM     | |  |
+| Friday   |  10:00PM - 10:30PM     | 1:1 With Sammy| Hangouts |
+| Saturday  |  9:00PM - 9:30PM       |1:1 With Sakshi |Hangouts |
+| Saturday   |  11:00PM - 11:30PM     |1:1 With Sanket |Hangouts |
 | Sunday   |  10:00PM - 12:00AM       | | |
