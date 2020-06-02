@@ -4,7 +4,7 @@ I shall be working on enhancing the Systers Portal under the mentorship of [May]
 I am a second year student at Jadavpur University,India pursuing B.E in Information Technology.I have experience with a few programming languages including Python, Javascript and C++. Apart from coding I am a bibliophile and also love to spend time with some quality music and my guitar.
 
 # Profile Links
-[Github](https://github.com/ritwickraj78) | [Linkedin](https://www.linkedin.com/in/ritwick-raj-299942189/) | [Medium](https://medium.com/@ritwickraj78) | [GSoC Proposal](https://docs.google.com/document/d/1JLBqP9Ts0Bjcv84G3JslVh3ZEoUWZ9E1ktvEwYk7nFg/edit?usp=sharing)
+[Github](https://github.com/ritwickraj78) | [Linkedin](https://www.linkedin.com/in/ritwick-raj-299942189/) | [Medium](https://medium.com/@ritwickraj78) | [GSoC Proposal](https://docs.google.com/document/d/1JLBqP9Ts0Bjcv84G3Jsh3ZEoUWZ9E1ktvEwYk7nFg/edit?usp=sharing)
 
 # Work Hours
 | Days      |  Hours (IST) | Meeting | Tool  |
