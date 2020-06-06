@@ -9,16 +9,19 @@ I am a second year student at Jadavpur University,India pursuing B.E in Informat
 # Work Hours
 | Days      |  Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
+| Monday    |  10:00AM - 2:00PM         | | |
 | Monday    |  10:30PM - 11:30PM         |Portal Weekly Session |Hangouts |
-| Tuesday   |  2:00PM - 4:00PM        | | |
+| Monday    |  11:30AM - 2:00PM         | | |
+| Tuesday   |  10:00AM - 2:00PM        | | |
 | Tuesday |  10:00PM - 2:00AM       | | |
-| Wednesday   |  2:00PM - 4:00PM        | | |
-| Wednesday    |  10:30PM - 11:30PM       || |
-| Wednesday   |  11:30PM - 2:00AM       | | |
-| Thursday   |  11:00PM - 12:00AM          | |  |
-| Thursday  |  12:00AM - 2:00AM       | | |
+| Wednesday   |  10:00AM - 2:00PM        | | |
+| Wednesday    |  10:00PM - 2:00PM       || |
+| Thursday   |  10:00AM - 2:00PM       | | |
+| Thursday   |  10:00PM - 2:00AM          | |  |
+| Friday   |  10:00AM - 2:00PM       | | |
 | Friday  |  8:00PM - 8:30PM        |1:1 With May |Hangouts |
 | Friday   |  10:00PM - 10:30PM     | 1:1 With Sammy| Hangouts |
+| Friday   |  10:30PM - 2:00AM       | | |
 | Saturday  |  9:00PM - 9:30PM       |1:1 With Sakshi |Hangouts |
 | Saturday   |  11:00PM - 11:30PM     |1:1 With Sanket |Hangouts |
-| Sunday   |  10:00PM - 12:00AM       | | |
+| Sunday   |  10:00AM - 12:00PM       | | |
