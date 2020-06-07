@@ -25,3 +25,208 @@ I am a second year student at Jadavpur University,India pursuing B.E in Informat
 | Saturday  |  9:00PM - 9:30PM       |1:1 With Sakshi |Hangouts |
 | Saturday   |  11:00PM - 11:30PM     |1:1 With Sanket |Hangouts |
 | Sunday   |  10:00AM - 12:00PM       | | |
+
+### Weekly Status Report for Week 1
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Setup the wiki profile page.
+- Added office hours
+- Filled in when is good
+- Scheduled 1:1 with mentors
+- Worked on my weekly schedule of work.
+- Setup Medium account
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Attend Team Building Meeting
+- Attend 1:1 with mentors
+- Work on the blog
+- Go through the twitter docs
+
+#### How does your progress compare to your project schedule?
+
+no lagging as of now.
+
+### Weekly Status Report for Week 2
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Attended 1:1 with Mentors
+- Attended Team Building Meeting
+- Did some more research on my proposal
+- Found out possible blockers
+- Presented a presentation on webrtc vs zoom
+- Worked on the workflow of the campaign bot
+- Finalized on the Virtual Meets Tech Stack
+- Discussed first phase deliverables
+- Started working on the UI mocks for phase 1
+- Worked on the introductory blog post
+- Attended Portal Dev env session
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Attend Portal Team Meeting
+- Attend 1:1 with mentors
+- Publish the blog
+- Complete the mocks
+
+
+#### How does your progress compare to your project schedule?
+
+In time
+
+### Weekly Status Report for Week 3
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Had 3:1 with mentors
+- Broke down phase one issues into user stories
+- Completed the UI mocks given
+- Worked on the changes suggested after the review.
+- Went through the complications regarding the changes in bringing the meetus a level up
+- Broke down the phase two work into user stories and issues with the mentors
+- Worked on phase 2 UI Mocks
+- Worked on ER Diagram
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Attend meetings with mentors and weekly meeting
+- Submit the UI mocks given for phase two
+- Submit the blog(Forgot the Submit the last time:( )
+
+
+#### How does your progress compare to your project schedule?
+
+no lagging as of now.
+
+### Weekly Status Report for Week 4
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Attended 3:1 with mentors 
+- Attended portal weekly meeting
+- Attended 1:1 with May
+- Attended portal biweekly meeting
+- Discussed the changes to be made with the entire community.
+- Submitted ER Diagram
+- Submitted all UI Mocks and got it approved from mentors
+- Published the blog post
+- Clarified workflow for the meetups
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Attend portal team meeting
+- Attend 3:1 with mentors
+- Work on the issues for Phase 1 as coding period begins
+
+
+#### How does your progress compare to your project schedule?
+
+In time
+
+# Coding period Begins
+### Weekly Status Report for Week 5
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Attended 2:1 with Sammy and Sakshi
+- Attended 1:1 with Sanket
+- Attended Portal Team Meeting
+- Added Settings PR for First Issue
+- Made changes on the PR as suggested by the mentors
+- Made changes in the Community by adding location fields
+- Added Required Tests
+- Corrected all Failing Checks.
+- Read about ajax requests and how to work on django with them
+- Added Search Bar and Submitted the PR for the same
+- Tried implementing the sticky search
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Complete the search for communities feature and submit the PR
+- Attend 1:1 with mentors
+- Attend orientation session for GSoC
+- Attend Portal Team Meeting
+- Start work with bringing meetups a level up
+
+
+#### How does your progress compare to your project schedule?
+
+In time
+
