@@ -6,6 +6,7 @@
 * [How to Contribute](https://github.com/anitab-org/portal/wiki/How-to-Contribute)
     * [Commit Message Style Guide](https://github.com/anitab-org/portal/wiki/Commit-Message-Style-Guide)
     * [Maintainer Guidelines](https://github.com/anitab-org/portal/wiki/Maintainer-Guidelines)
+* [Portal Project Requirements](https://docs.google.com/document/d/1LCGhXPDmwivQGG0EYeJaMlEzBsK9Tp-kOvX9aBTSdqY/edit)
 
 **Documentation**
 
