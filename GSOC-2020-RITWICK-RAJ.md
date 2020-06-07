@@ -200,6 +200,8 @@ In time
 - Read about ajax requests and how to work on django with them
 - Added Search Bar and Submitted the PR for the same
 - Tried implementing the sticky search
+- Published Blog for week 1 [Link](https://medium.com/ritwick-raj-gsoc20/gsoc20-coding-phase-week-1-a91ca469d7b6)
+- Checkins 
 
 #### What issues or roadblocks have you encountered this week?
 
