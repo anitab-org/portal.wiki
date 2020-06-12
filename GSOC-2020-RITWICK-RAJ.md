@@ -186,6 +186,7 @@ No
 In time
 
 # Coding period Begins
+
 ### Weekly Status Report for Week 5
 #### What have you accomplished this week (list specific items accomplished)?
 
@@ -232,3 +233,49 @@ No
 
 In time
 
+### Weekly Status Report for Week 6
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Attended 1:1 with May
+- Attended 3:1 with Sanket, Sammy and Sakshi
+- Attended Portal Team Meeting
+- Made Final PR for the User Story 1 -  User Story 1 - Mapview for communities
+- Made changes on the PR as suggested by the mentors
+- Got 2 PRs Merged this week
+- Added Tests for all Mapview for communities
+- Made changes on the PR as suggested by the mentors
+- Got 2 PRs Merged this week
+- Added Tests for all Features added
+- Added Maps Key as environment variable so that one can be created in travis.
+- Began with User Story 2 - Removing meetup locations
+- Removed all unnecessary models from meetups
+- Removed all views which are not required.
+- Made daily checkins
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Complete removing everything which is not required in meetup app 
+- Attend 1:1 with mentors and admin
+- Attend Portal Team Meeting
+- Hoping to complete the meetup skeleton by the end of the week(Basic structure)
+
+
+#### How does your progress compare to your project schedule?
+
+In time
