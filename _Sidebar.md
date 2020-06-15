@@ -1,19 +1,42 @@
 # Portal
 
-* [Home](home)
-* [About Systers](http://systers.io/)
-* [Getting Started](https://github.com/systers/portal/issues?q=is%3Aopen+is%3Aissue+label%3AFirst-Timers-Only)
+* [Home](Home)
+* [AnitaB.org](https://anitab.org/)
+* [About AnitaB.org Open Source](url)
+* [Getting Started](Getting-Started)
+    * [First Timers Issues](https://github.com/systers/portal/issues?q=is%3Aopen+is%3Aissue+label%3AFirst-Timers-Only)
 * [How to Contribute](https://github.com/anitab-org/portal/wiki/How-to-Contribute)
     * [Commit Message Style Guide](https://github.com/anitab-org/portal/wiki/Commit-Message-Style-Guide)
+    * [Test the App](How-to-Test-the-Application)
     * [Maintainer Guidelines](https://github.com/anitab-org/portal/wiki/Maintainer-Guidelines)
-* [Portal Project Requirements](https://docs.google.com/document/d/1LCGhXPDmwivQGG0EYeJaMlEzBsK9Tp-kOvX9aBTSdqY/edit)
 
 **Documentation**
+* [Project Requirements](https://docs.google.com/document/d/1LCGhXPDmwivQGG0EYeJaMlEzBsK9Tp-kOvX9aBTSdqY/edit)
+* Setup and Install
+    * [Fork, Clone & Remote](Fork,-Clone-&-Remote)
+       * [Setup and Install for OSX](Installation-Instructions-for-OSX)
+    * [Open Project on ______](Open-the-Project-in-)
+    * [Export Environment Variables](Environment-Variables)
+* [User Interface Design](User-Interface-Design)
+* Development
+    * [Tech Stack](Tech-Stack)
+    * [Coding Standards](Coding-Standards)
+    * [Technical Decisions](Technical-Decisions)
+    * [Code Organization](Code-Organization)
+    * [User Authentication](User-Authentication)
+    * [Using Backend _________](Using-Backend-)
+* [Database Design](Database-Design)
+* Initial Docs
+    * [Backend Documentation](url)
+    * [App Documentation](url)
+* [Main Concepts](Main-Base-Concepts)
+    * [Community Creation](Community-Creation)
+    * [Community Events](Community-Events)
+    * [Community Resources](Community-Resources)
+* [Future Ideas](Future-Ideas)
 
-* [Setup and Install for OSX](Installation-Instructions-for-OSX)
 
 **Outreachy Interns**
-
 * [2017 - Poojitha](https://github.com/systers/portal/wiki/Outreachy-September-'17---Round-15-Work:-Portal-%5BPoojitha%5D)
 
 **GSoC Students**
