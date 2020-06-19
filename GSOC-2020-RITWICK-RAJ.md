@@ -279,3 +279,47 @@ No
 #### How does your progress compare to your project schedule?
 
 In time
+
+### Weekly Status Report for Week 7
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Completed Removing the Meetup Location Model
+- Redesigned the complete structure for meetups. 
+- Added permissions for leaders and groups
+- Started on the failing tests.
+- Made Progress in documenting the wiki as well as the Portal Drive
+- Attended 1:1 with May
+- Attended 3:1 with Sanket, Sammy and Sakshi
+- Attended Portal Team Meeting
+- Got final PR merged for user story 2. MapView for Communities
+- Made daily checkins
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Correct all tests
+- Make required changes suggested by the mentors.
+- Finish User Story 2
+- Attend 1:1 with mentors and admin
+- Attend Portal Team Meeting
+- Document the Wiki as per the wireframe provided by May.
+
+
+#### How does your progress compare to your project schedule?
+
+In time
