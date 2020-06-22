@@ -15,7 +15,6 @@
 * Setup and Install
     * [Fork, Clone & Remote](Fork,-Clone-&-Remote)
        * [Setup and Install for OSX](Installation-Instructions-for-OSX)
-    * [Open Project on ______](Open-the-Project-in-)
     * [Export Environment Variables](Environment-Variables)
 * [User Interface Design](User-Interface-Design)
 * Development
