@@ -323,3 +323,49 @@ No
 #### How does your progress compare to your project schedule?
 
 Slighty Ahead of Time.
+
+### Weekly Status Report for Week 8
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Submitted PR for Removing Dependency on Meetup Location
+- Corrected All Tests
+- Added Extra Unit Tests
+- Made all changes decided in the Portal Work Session
+- Attended Portal Work Session
+- Submitted PR for Meetup Search Revamp
+- Added Tests for the Search Feature
+- Attended 3:1 with Sanket, Sammy and Sakshi
+- Attended Portal Team Meeting
+- Completed User Story 3. The second last one for this phase
+- Made daily checkins
+- Documented the Portal Wiki
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Make a final PR on the Menu Revamp
+- Make required changes suggested by mentors
+- Finish User Story 4
+- Attend 1:1 with mentors and admin
+- Attend Portal Team Meeting
+- Document the Wiki as per the wireframe provided by May.
+- Document the Portal Drive
+
+#### How does your progress compare to your project schedule?
+
+In time
