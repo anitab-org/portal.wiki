@@ -16,7 +16,7 @@
     * [Fork, Clone & Remote](Fork,-Clone-&-Remote)
        * [Setup and Install for OSX](Installation-Instructions-for-OSX)
     * [Export Environment Variables](Environment-Variables)
-* [User Interface Design](User-Interface-Design)
+* [User Interface Design](https://docs.google.com/document/d/1wNdZ_jNAuSNa_E6i9kXGY5i-eVMpCgDqm6R8-2w6bq0/edit?usp=sharing)
 * Development
     * [Tech Stack](Tech-Stack)
     * [Coding Standards](Coding-Standards)
