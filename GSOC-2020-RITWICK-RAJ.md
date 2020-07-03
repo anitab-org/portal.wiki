@@ -369,3 +369,48 @@ No
 #### How does your progress compare to your project schedule?
 
 In time
+
+### Weekly Status Report for Week 9
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Worked on Dropdown UI for Portal
+- Tried out different ways to implement the IP Location for the User
+- Made all changes on the code reviews for the PRs
+- Completed User Story 4 (All of them for first coding phase before time)
+- Updated the Wiki with the Code Organization and Requirements
+- Updated the Portal Drive with all the information of the community bonding period
+- Started work on Phase 2 with the Meetup History
+- Tried out different ways of going with meetup feature
+- Started to read documentation and implementation for APScheduler
+- Attended 3:1 with mentors
+- Attended Portal Team Meeting
+- Made daily check-ins
+- Submitted the Blog.
+- Submitted Phase 1 evaluation.
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Keep All Documentation Up to Date
+- Submit PR for Meetup History
+- Attend 1:1 with mentors and admin
+- Attend Portal Team Meeting
+
+#### How does your progress compare to your project schedule?
+
+Slightly ahead of time.
