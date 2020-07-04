@@ -20,9 +20,10 @@
 * Development
     * [Tech Stack](Tech-Stack)
     * [Coding Standards](Coding-Standards)
-    * [Technical Decisions](https://docs.google.com/document/d/18T29U7qRonU1dZcoL1KT0MxpW2jHjWuSLZJ3a9FMWFw/edit?usp=sharing)
+    * [Technical Discussions](https://docs.google.com/document/d/18T29U7qRonU1dZcoL1KT0MxpW2jHjWuSLZJ3a9FMWFw/edit?usp=sharing)
     * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)
+    * [Technical Decisions](Technical-Decisions)
 * [Database Design](Database-Design)
 * Initial Docs
     * [Backend Documentation](url)
