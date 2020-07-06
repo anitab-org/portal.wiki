@@ -21,3 +21,35 @@ These are a few reasons why Django is considered as an apt framework for this pr
 
 ## Anyone wishing to try their hands on Django can check out the excellent documentation by checking out this [link](https://docs.djangoproject.com/en/3.0/) 
 
+# Django-AllAuth
+
+***All the Authentication Done for the Portal is done by DJango-ALlauth which provides great abstraction over User Authentication and Social Accounts Authentication.***
+
+The Following are the Reasons for Using Django-AllAuth
+
+- Signup of both local and social accounts
+- Connecting more than one social account to a local account
+- Disconnecting a social account – requires setting a password if only the local account remains
+- Optional instant-signup for social accounts – no questions asked
+- E-mail address management (multiple e-mail addresses, setting a primary)
+- Password forgotten flow
+- E-mail address verification flow
+- A huge number of Social Account Providers
+
+### Architecture & Design
+
+- Pluggable signup form for asking additional questions during signup.
+- Support for connecting multiple social accounts to a Django user account.
+- The required consumer keys and secrets for interacting with Facebook, Twitter and the likes are to be configured in the database via the - 
+  Django admin using the SocialApp model.
+- Consumer keys, tokens make use of the Django sites framework. This is especially helpful for larger multi-domain projects, but also allows for easy switching between a development (localhost) and production setup without messing with your settings and database.
+
+
+For more info, visit the following link [Django-Allauth](https://django-allauth.readthedocs.io/en/latest/overview.html).
+
+## Django Nose
+
+***Testing proves to be an important part of any product. IN case of Portal we abide by Django-Nose For testing and Coverage.***
+
+
+ 
