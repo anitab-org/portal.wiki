@@ -51,5 +51,49 @@ For more info, visit the following link [Django-Allauth](https://django-allauth.
 
 ***Testing proves to be an important part of any product. IN case of Portal we abide by Django-Nose For testing and Coverage.***
 
+The Reasons for Using Django-Nose
 
- 
+Django-nose provides all the goodness of nose in your Django tests, like:
+
+- Testing just your apps by default, not all the standard ones that happen to be in INSTALLED_APPS
+- Running the tests in one or more specific modules (or apps, or classes, or folders, or just running a specific test)
+- Obviating the need to import all your tests into tests/__init__.py. This not only saves busy-work but also eliminates the possibility of - accidentally shadowing test classes.
+- Taking advantage of all the useful nose plugins
+
+For more info visit https://django-nose.readthedocs.io/
+
+## Flake 8
+
+***Used to catch linting and indentation warning and errors.***
+
+## Pinax Notification
+
+***Pinax Notification is being used in the Portal to send in-app Notifications based on different triggers or actionss.***
+
+Features provided by Pinax Notifications
+
+- Submission of notification messages by other apps
+- Notification messages via email (configurable by user)
+- Ability to supply your own backend notification channels
+- Ability to scope notifications at the site level
+
+## Django-selenium
+
+***Web Driver Selenium tests are done using django-selenium in the Portal***
+
+## GeoIP2
+
+*** This particular Library is being used to fetch user locations from the maxmind database.***
+
+Reasons for Using GeoIP2
+
+- IP geolocation is inherently imprecise. Locations are often near the center of the population. Any location provided by a GeoIP2 database or web service should not be used to identify a particular address or household.
+- Many of the records returned by the GeoIP web services and databases include a geoname_id field. This is the ID of a geographical feature (city, region, country, etc.) in the GeoNames database.
+- Easy to fetch location details using the Url Headers.
+
+## Crispy Forms
+
+*** Crispy forms are used in the Portal to make the Default Django forms more intuitive and giving it a human touch. Helps provide customized form rendering in django***
+
+For more details visit the Link : https://django-crispy-forms.readthedocs.io/en/d-0/index.html
+
