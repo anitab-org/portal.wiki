@@ -31,6 +31,7 @@
 * [Main Concepts](Main-Base-Concepts)
     * [Community Creation](Community-Creation)
     * [Community Resources](Community-Resources)
+    * [Meetups Creation](Meetups)
 * [Future Ideas](Future-Ideas)
 
 
