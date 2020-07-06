@@ -30,7 +30,6 @@
     * [App Documentation](url)
 * [Main Concepts](Main-Base-Concepts)
     * [Community Creation](Community-Creation)
-    * [Community Events](Community-Events)
     * [Community Resources](Community-Resources)
 * [Future Ideas](Future-Ideas)
 
