@@ -414,3 +414,47 @@ No
 #### How does your progress compare to your project schedule?
 
 Slightly ahead of time.
+
+### Weekly Status Report for Week 10
+#### What have you accomplished this week (list specific items accomplished)?
+
+- Submitted PR for Meetup History Backend
+- Submitted Respective changes for Meetup History Frontend
+- Completed User Story 5 from my side
+- Made documentation somewhat up to date
+- Started Reading APScheduler and Celery Docs
+- Tried out different ways to implement settings in backend
+- Attended 3:1 with mentors
+- Attended Portal Team Meeting
+- Made daily check-ins
+- Submitted the Blog.
+
+#### What issues or roadblocks have you encountered this week?
+
+No roadblocks for this week.
+
+#### Have they been resolved, and if so, how?
+
+-N.A-
+
+#### Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+
+-N.A-
+- Submitted Phase 1 evaluation.
+
+
+#### Is further assistance necessary to resolve existing issues?
+
+No
+
+#### What do you plan to accomplish next week?
+
+- Documentation
+- Made Changes suggested by mentors on PR
+- Settings for Users issue
+- Attend 1:1 with mentors and admin
+- Attend Portal Team Meeting
+
+#### How does your progress compare to your project schedule?
+
+In time.
