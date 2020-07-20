@@ -32,6 +32,7 @@
     * [Community Creation](Community-Creation)
     * [Community Resources](Community-Resources)
     * [Meetups Creation](Meetups)
+    * [Groups and Permissions](Permissions)
 * [Future Ideas](Future-Ideas)
 
 
