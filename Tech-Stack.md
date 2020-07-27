@@ -1,8 +1,8 @@
-# Tech Stack Used in Django
+# Tech Stack Used in Portal
 
 ### Language - **Python 3.x**
 
-### Framework - **Django 1.11**
+### Framework - **Django 3.04**
 
 ***
 
