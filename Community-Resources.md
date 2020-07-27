@@ -4,7 +4,7 @@
 
 Now that the community is created and members can be added, the next step which comes up is the need to create resources and news and share them with the members of the community. There could have been a few ways it could have been done precisely:
 
-* Create an Email Channel and Share Stuff with All Members on the Channel.
+* Create an Email Channel and Share information with All Members on the Channel.
 * Provide an Option to Create and Add Resources News and Topics on the Portal itself.
 
 The Second Option was chosen because of the following reasons.
