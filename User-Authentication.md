@@ -8,7 +8,7 @@ Fundamentally, the concept of a user account exists for two reasons: access cont
 
 ***Features***
 
-two types of users in a Django application: superuser accounts and regular users. Superusers have every attribute and privilege of regular accounts, but also have access to the Django admin panel. Essentially, superusers can create, edit, or delete any data in the application, including other user accounts.
+There are two types of users in a Django application: superuser accounts and regular users. Superusers have every attribute and privilege of regular accounts, but also have access to the Django admin panel. Essentially, superusers can create, edit, or delete any data in the application, including other user accounts.
 
 ## How is it done in the Backend of Django?
 
