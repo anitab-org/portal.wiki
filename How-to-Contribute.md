@@ -36,7 +36,7 @@ Documentation is a very important part of Open Source. These is what new contrib
 You may check issues labeled with [Category: Documentation/Training](https://github.com/anitab-org/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Category%3A+Documentation%2FTraining%22+) This documentation can be related with code, quality assurance test cases, the application features, anything related with this project. Here are some examples of documentation: 
 * [Home](https://github.com/anitab-org/portal/wiki)
 * [Maintainer Guidelines](https://github.com/anitab-org/portal/wiki/Maintainer-Guidelines)
-* [This wiki!](https://github.com/anitab-org/portal/wiki/_new)
+* [This wiki!](https://github.com/anitab-org/portal/wiki/How-to-Contribute)
 
 ## Outreach/Training/Research
 For this you can promote the project in whatever way you feel comfortable with. Here's some examples:
