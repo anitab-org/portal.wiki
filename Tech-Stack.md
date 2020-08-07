@@ -21,3 +21,17 @@
 **[Django--allauth](https://django-allauth.readthedocs.io/en/latest/)** - Authentication
 
 **[GeoIp2](https://geoip2.readthedocs.io/)** - Fetching User Locations
+
+**[Django-Ipware](https://github.com/un33k/django-ipware)** - Fetching IP for Users from their Mete Headers
+
+**[Natural Language Toolkit](http://www.nltk.org/)** - For Stopwords and Tokenizing Text Data
+
+**[Gensim](https://radimrehurek.com/gensim/)** - Creating Similarity Objects and TF-IDF to get similarity score
+
+**[Django-MultiUpload](https://github.com/Chive/django-multiupload)** - To support multiple image upload in django
+
+**[pyJWT](https://pyjwt.readthedocs.io/en/stable/)** - Create JWT tokens for Zoom API Authentication
+
+**[Python APScheduler](https://apscheduler.readthedocs.io/)** - For Async Tasks and Scheduled Emails
+
+
