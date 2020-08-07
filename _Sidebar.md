@@ -33,6 +33,7 @@
     * [Community Resources](Community-Resources)
     * [Meetups Creation](Meetups)
     * [Groups and Permissions](Permissions)
+    * [Zoom Meetings](Zoom-Meetings)
 * [Future Ideas](Future-Ideas)
 
 
