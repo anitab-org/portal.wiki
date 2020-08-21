@@ -13,7 +13,7 @@ Setup for Developers (working on OSX)
     module then follow the following steps of code in the terminal to set up:
     (Replace *foo* in all the paths below with the Username on your system)::
 
-         $ brew install openss
+         $ brew install openssl
          $ brew install pyenv
          $ CFLAGS="-I$(brew --prefix openssl)/include" LDFLAGS="-L$(brew --prefix openssl)/lib" pyenv install 3.3.5
          $ cd /Users/foo/.pyenv)
