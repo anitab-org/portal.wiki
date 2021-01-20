@@ -9,6 +9,7 @@
     * [Commit Message Style Guide](https://github.com/anitab-org/portal/wiki/Commit-Message-Style-Guide)
     * [Test the App](How-to-Test-the-Application)
     * [Maintainer Guidelines](https://github.com/anitab-org/portal/wiki/Maintainer-Guidelines)
+    * [Design Contributions](Design-Contributions)
 
 **Documentation**
 * [Project Requirements](https://docs.google.com/document/d/1LCGhXPDmwivQGG0EYeJaMlEzBsK9Tp-kOvX9aBTSdqY/edit)
